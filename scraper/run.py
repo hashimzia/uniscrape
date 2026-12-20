@@ -72,6 +72,10 @@ def log_summary(r: dict):
     """Readable crawl summary in the Actions log (so it can be checked without downloading files)."""
     log.info("SUMMARY pages=%s relevant=%s sections=%s pdfs=%s sitemap_urls=%s",
              r["pages_fetched"], r["pages_relevant"], r["candidate_sections"], r["pdfs"], r["sitemap_urls"])
+    log.info("SUMMARY stopped: %s", r["stop_reason"])
+    log.info("SUMMARY %s", r["robots"] or "robots.txt: not read")
+    log.info("SUMMARY skipped %d queued pages in low-yield sections: %s", r["skipped_low_yield"],
+             "; ".join(r["pruned_sections"][:10]) or "none")
     log.info("SUMMARY http_status=%s first_block_after=%s stopped_blocked=%s",
              r["http_status"], r["first_block_after_ok_pages"], r["stopped_because_blocked"])
     for s in r["blocked_samples"][:10]:
@@ -102,7 +106,9 @@ async def scrape_one(url: str, s: Settings, name: str | None = None) -> None:
         "candidate_chars": sum(len(x.text) for x in res.sections),
     }
     report["est_tokens_in"] = int(report["candidate_chars"] / 3.6) + 900 * max(1, len(res.sections) // 8)
-    report |= {"http_status": res.status_counts, "first_block_after_ok_pages": res.first_block_at,
+    report |= {"stop_reason": res.stop_reason, "robots": res.robots,
+               "skipped_low_yield": res.skipped_low_yield, "pruned_sections": res.pruned_prefixes,
+               "http_status": res.status_counts, "first_block_after_ok_pages": res.first_block_at,
                "stopped_because_blocked": res.stopped_blocked, "blocked_samples": res.blocked_samples,
                "fetched_by_path": dict(res.fetched_prefixes.most_common(40)),
                "relevant_urls": sorted({x.url for x in res.sections})}

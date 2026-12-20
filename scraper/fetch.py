@@ -51,6 +51,7 @@ class Fetcher:
         self.backoffs = 0
         self.blocked = False                       # site keeps refusing us -> stop crawling
         self._ok = 0
+        self.robots_note = ""
 
     async def close(self):
         await self.client.aclose()
@@ -70,11 +71,22 @@ class Fetcher:
             try:
                 r = await self.client.get(origin + "/robots.txt")
                 if r.status_code == 200:
-                    rp.parse(r.text.splitlines())
+                    lines = r.text.splitlines()
+                    rp.parse(lines)
                     d = rp.crawl_delay(USER_AGENT) or rp.crawl_delay("*")
+                    rr = rp.request_rate(USER_AGENT) or rp.request_rate("*")
+                    # the site's own rate rules win over our default (never faster than 4 req/s)
                     if d:
-                        self.crawl_delay = max(self.crawl_delay, min(float(d), 10.0))
+                        self.crawl_delay = min(max(float(d), 0.25), 10.0)
+                    if rr and rr.requests:
+                        self.crawl_delay = max(self.crawl_delay if d else 0.25, min(rr.seconds / rr.requests, 10.0))
+                    n_dis = sum(1 for ln in lines if ln.strip().lower().startswith("disallow:") and ln.split(":", 1)[1].strip())
+                    self.robots_note = (f"{origin}/robots.txt: Crawl-delay={d or 'not set'}, "
+                                        f"Request-rate={f'{rr.requests}/{rr.seconds}s' if rr else 'not set'}, "
+                                        f"{n_dis} Disallow rules, {len(rp.site_maps() or [])} sitemaps; "
+                                        f"using {self.crawl_delay:.1f}s between requests")
                 else:
+                    self.robots_note = f"{origin}/robots.txt: HTTP {r.status_code} (no rules)"
                     rp = None  # no robots.txt -> everything allowed
             except httpx.HTTPError:
                 rp = None
@@ -162,7 +174,7 @@ class Fetcher:
             return Page(final, r.status_code, "pdf", text=pdf_text(r.content))
         if "html" in ctype or not ctype:
             html = r.text
-            if self.s.use_playwright and (render_hint or looks_js_rendered(html)):
+            if self.s.use_playwright and looks_js_rendered(html):
                 html = await self.render(final) or html
             return Page(final, r.status_code, "html", text=html)
         return Page(final, r.status_code, "other")

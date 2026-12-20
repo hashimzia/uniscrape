@@ -10,7 +10,7 @@ on:
       max_pages:
         description: "Page budget"
         required: false
-        default: "1500"
+        default: "800"
       js:
         description: "Render JavaScript-heavy funding pages with Chromium"
         type: boolean
@@ -52,7 +52,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           INPUT_URL: ${{ inputs.url }}
-          MAX_PAGES: ${{ inputs.max_pages || '1500' }}
+          MAX_PAGES: ${{ inputs.max_pages || '800' }}
           USE_JS: ${{ github.event_name == 'schedule' || inputs.js }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |

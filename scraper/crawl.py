@@ -31,6 +31,10 @@ class CrawlResult:
     blocked_samples: list = field(default_factory=list)
     first_block_at: int | None = None
     stopped_blocked: bool = False
+    stop_reason: str = ""
+    robots: str = ""
+    skipped_low_yield: int = 0
+    pruned_prefixes: list = field(default_factory=list)
 
 
 async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlResult:
@@ -76,6 +80,18 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
             push(u, score + bonus, 1)
 
         seen_text: Counter = Counter()   # boilerplate detection across pages
+        # adaptive pruning: sections of the site that keep yielding nothing get dropped
+        pfx_fetched: Counter = Counter()
+        pfx_relevant: Counter = Counter()
+        since_relevant = 0               # pages since the last page with new funding content
+
+        def prefix(u: str) -> str:
+            return "/" + "/".join(u.split("/")[3:5])
+
+        def low_yield(u: str) -> bool:
+            k = prefix(u)
+            n = pfx_fetched[k]
+            return n >= s.prune_after and pfx_relevant[k] / n < s.prune_min_yield
         lock = asyncio.Lock()
         active = 0
 
@@ -83,14 +99,28 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
             nonlocal active
             while True:
                 async with lock:
-                    if res.pages_fetched >= s.max_pages or fetcher.blocked:
+                    if res.pages_fetched >= s.max_pages:
+                        res.stop_reason = res.stop_reason or f"page budget ({s.max_pages}) reached"
                         return
-                    if not frontier:
+                    if fetcher.blocked:
+                        res.stop_reason = "site kept refusing requests"
+                        return
+                    if res.pages_fetched >= s.min_pages and since_relevant >= s.stop_after_dry:
+                        res.stop_reason = res.stop_reason or f"no new funding content in the last {since_relevant} pages"
+                        return
+                    item = None
+                    while frontier:
+                        cand = heapq.heappop(frontier)
+                        if cand[2] != start and low_yield(cand[2]):
+                            res.skipped_low_yield += 1
+                            continue
+                        item = cand
+                        break
+                    if item is None:
                         if active == 0:
+                            res.stop_reason = res.stop_reason or "nothing left to crawl"
                             return
-                        item = None
                     else:
-                        item = heapq.heappop(frontier)
                         res.pages_fetched += 1
                         active += 1
                 if item is None:
@@ -107,9 +137,11 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
                         active -= 1
 
         async def handle(url: str, prio: float, depth: int):
+            nonlocal since_relevant
             if url.lower().endswith(".pdf") and not s.follow_pdfs:
                 return
-            res.fetched_prefixes["/" + "/".join(url.split("/")[3:5])] += 1
+            res.fetched_prefixes[prefix(url)] += 1
+            pfx_fetched[prefix(url)] += 1
             page = home if url == start else await fetcher.fetch(url, render_hint=prio >= 8)
             if page.error:
                 res.errors[page.error.split(":")[0]] += 1
@@ -129,6 +161,10 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
             if relevant:
                 res.pages_relevant += 1
                 res.sections.extend(relevant)
+                pfx_relevant[prefix(url)] += 1
+                since_relevant = 0
+            else:
+                since_relevant += 1
             page_bonus = 3 if relevant else 0
             for ln in links:
                 sc = url_score(ln.url, ln.anchor) + page_bonus - depth * 0.5
@@ -140,6 +176,10 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
         res.blocked_samples = fetcher.blocked_samples
         res.first_block_at = fetcher.first_block_at
         res.stopped_blocked = fetcher.blocked
+        res.pruned_prefixes = sorted(
+            (f"{k} ({pfx_relevant[k]}/{n} useful)" for k, n in pfx_fetched.items()
+             if n >= s.prune_after and pfx_relevant[k] / n < s.prune_min_yield))
+        res.robots = fetcher.robots_note
     finally:
         await fetcher.close()
 

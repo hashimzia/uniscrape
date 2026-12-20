@@ -15,7 +15,11 @@ USER_AGENT = (
 @dataclass
 class Settings:
     # Crawl
-    max_pages: int = 1500            # hard page budget per university
+    max_pages: int = 800             # safety cap per university
+    min_pages: int = 150             # always crawl at least this many before early stopping
+    stop_after_dry: int = 150        # stop after this many pages in a row with no new funding content
+    prune_after: int = 30            # once a site section (/a/b) has had this many pages fetched...
+    prune_min_yield: float = 0.05    # ...skip the rest of it if under 5% of them had funding content
     max_depth: int = 6
     concurrency: int = 3             # parallel workers (still limited by `delay`)
     delay: float = 1.0               # min seconds between ANY two requests to the site (global)

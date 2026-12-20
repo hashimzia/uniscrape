@@ -34,7 +34,7 @@ Actions → **Scrape university** → Run workflow → paste `https://www.imperi
 - **Dry run** first if you want: crawls without calling Claude and uploads a report
   (`crawl-reports` artifact) listing every candidate section and the estimated cost.
 - **Leave URL empty** to refresh every university already scraped. This also runs every Monday.
-- Runs take ~15–40 min for a big site (polite crawling: robots.txt, ~2 requests/sec).
+- Runs take ~5–15 min. The crawl follows robots.txt (including Crawl-delay; 1 request/sec if none is set), stops once ~150 pages in a row add nothing new, and skips site sections that keep yielding nothing. 800 pages is a safety cap.
 
 Mobile: the GitHub app can trigger workflows too.
 
