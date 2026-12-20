@@ -32,7 +32,7 @@ class Settings:
     # LLM
     provider: str = "anthropic"
     model: str = "claude-haiku-5-5"
-    llm_concurrency: int = 4
+    llm_concurrency: int = 8
     batch_chars: int = 40_000        # ~10k tokens of section text per LLM call
     max_section_chars: int = 12_000
     max_output_tokens: int = 8_000

@@ -169,7 +169,8 @@ def main(argv=None):
 
     logging.basicConfig(level=logging.DEBUG if a.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
-    logging.getLogger("httpx").setLevel(logging.WARNING)
+    for noisy in ("httpx", "httpx2", "httpcore", "anthropic"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
 
     s = Settings(max_pages=a.max_pages, concurrency=a.concurrency, delay=a.delay,
                  use_playwright=a.js, follow_pdfs=not a.no_pdf, model=a.model,
