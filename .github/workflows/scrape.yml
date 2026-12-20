@@ -1,0 +1,90 @@
+name: Scrape university
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "University homepage, e.g. https://www.imperial.ac.uk/ (leave empty to re-scrape all)"
+        required: false
+        default: ""
+      max_pages:
+        description: "Page budget"
+        required: false
+        default: "1500"
+      js:
+        description: "Render JavaScript-heavy funding pages with Chromium"
+        type: boolean
+        default: true
+      dry_run:
+        description: "Crawl only, no LLM calls (shows what would be extracted and estimated cost)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 2 * * 1"   # Mondays 02:17 UTC: refresh every registered university
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.js }}" = "true" ]; then
+            python -m playwright install --with-deps chromium
+          fi
+
+      - name: Scrape
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INPUT_URL: ${{ inputs.url }}
+          MAX_PAGES: ${{ inputs.max_pages || '1500' }}
+          USE_JS: ${{ github.event_name == 'schedule' || inputs.js }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=(--max-pages "$MAX_PAGES")
+          [ "$USE_JS" = "true" ] && args+=(--js)
+          [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
+          if [ -n "$INPUT_URL" ]; then
+            python -m scraper.run "$INPUT_URL" "${args[@]}"
+          else
+            python -m scraper.run --all "${args[@]}"
+          fi
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-reports
+          path: data/reports/
+          if-no-files-found: ignore
+
+      - name: Commit results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "scholarship-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Update scholarships: ${INPUT_URL:-all universities}"
+          git pull --rebase
+          git push
+        env:
+          INPUT_URL: ${{ inputs.url }}
