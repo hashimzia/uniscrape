@@ -17,8 +17,8 @@ class Settings:
     # Crawl
     max_pages: int = 1500            # hard page budget per university
     max_depth: int = 6
-    concurrency: int = 4             # parallel requests to the site
-    delay: float = 0.5               # min seconds between requests (per worker)
+    concurrency: int = 3             # parallel workers (still limited by `delay`)
+    delay: float = 1.0               # min seconds between ANY two requests to the site (global)
     timeout: float = 25.0
     max_sitemap_urls: int = 200_000
     follow_pdfs: bool = True

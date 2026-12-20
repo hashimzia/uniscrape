@@ -26,6 +26,11 @@ class CrawlResult:
     pdfs: int = 0
     errors: Counter = field(default_factory=Counter)
     sitemap_urls: int = 0
+    fetched_prefixes: Counter = field(default_factory=Counter)
+    status_counts: dict = field(default_factory=dict)
+    blocked_samples: list = field(default_factory=list)
+    first_block_at: int | None = None
+    stopped_blocked: bool = False
 
 
 async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlResult:
@@ -78,7 +83,7 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
             nonlocal active
             while True:
                 async with lock:
-                    if res.pages_fetched >= s.max_pages:
+                    if res.pages_fetched >= s.max_pages or fetcher.blocked:
                         return
                     if not frontier:
                         if active == 0:
@@ -104,6 +109,7 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
         async def handle(url: str, prio: float, depth: int):
             if url.lower().endswith(".pdf") and not s.follow_pdfs:
                 return
+            res.fetched_prefixes["/" + "/".join(url.split("/")[3:5])] += 1
             page = home if url == start else await fetcher.fetch(url, render_hint=prio >= 8)
             if page.error:
                 res.errors[page.error.split(":")[0]] += 1
@@ -130,6 +136,10 @@ async def crawl(start_url: str, s: Settings, name: str | None = None) -> CrawlRe
                     push(ln.url, sc, depth + 1)
 
         await asyncio.gather(*(worker() for _ in range(s.concurrency)))
+        res.status_counts = {str(k): v for k, v in sorted(fetcher.status_counts.items())}
+        res.blocked_samples = fetcher.blocked_samples
+        res.first_block_at = fetcher.first_block_at
+        res.stopped_blocked = fetcher.blocked
     finally:
         await fetcher.close()
 

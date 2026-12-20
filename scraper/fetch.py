@@ -5,6 +5,7 @@ import asyncio
 import gzip
 import logging
 import time
+from collections import Counter, deque
 from dataclasses import dataclass
 from urllib.parse import urlparse
 from urllib.robotparser import RobotFileParser
@@ -42,6 +43,14 @@ class Fetcher:
         self._pw = None
         self._browser_lock = asyncio.Lock()
         self.crawl_delay = settings.delay
+        # block detection
+        self.recent: deque = deque(maxlen=20)
+        self.status_counts: Counter = Counter()
+        self.blocked_samples: list[str] = []
+        self.first_block_at: int | None = None   # successful pages before the first 403/429
+        self.backoffs = 0
+        self.blocked = False                       # site keeps refusing us -> stop crawling
+        self._ok = 0
 
     async def close(self):
         await self.client.aclose()
@@ -83,7 +92,7 @@ class Fetcher:
     # ---------- rate limit ----------
     async def _wait(self):
         async with self._rate_lock:
-            gap = self.crawl_delay / max(1, self.s.concurrency)
+            gap = self.crawl_delay
             now = time.monotonic()
             sleep = self._last + gap - now
             if sleep > 0:
@@ -94,12 +103,16 @@ class Fetcher:
     async def get_raw(self, url: str) -> httpx.Response | None:
         if not await self.allowed(url):
             return None
+        if self.blocked:
+            return None
         await self._wait()
         for attempt in range(3):
             try:
                 r = await self.client.get(url)
-                if r.status_code in (429, 503):
-                    await asyncio.sleep(5 * (attempt + 1))
+                await self._track(url, r)
+                if r.status_code in (429, 503) and attempt < 2:
+                    ra = r.headers.get("retry-after", "")
+                    await asyncio.sleep(min(float(ra), 120) if ra.isdigit() else 10 * (attempt + 1))
                     continue
                 return r
             except httpx.HTTPError as e:
@@ -108,6 +121,32 @@ class Fetcher:
                     return None
                 await asyncio.sleep(2 * (attempt + 1))
         return None
+
+    async def _track(self, url: str, r: httpx.Response):
+        """Detect the site refusing us. Back off politely; give up after repeated blocks."""
+        code = r.status_code
+        self.status_counts[code] += 1
+        refused = code in (403, 429)
+        if not refused:
+            self._ok += 1
+        else:
+            if self.first_block_at is None:
+                self.first_block_at = self._ok
+            if len(self.blocked_samples) < 15:
+                self.blocked_samples.append(f"{code} {url}")
+        self.recent.append(refused)
+        if len(self.recent) >= 10 and sum(self.recent) >= 8:
+            self.backoffs += 1
+            if self.backoffs > 3:
+                self.blocked = True
+                log.error("site keeps refusing requests (HTTP %s); stopping crawl", code)
+                return
+            pause = 60 * self.backoffs
+            self.crawl_delay = min(self.crawl_delay * 2, 10.0)
+            log.warning("many refused requests; pausing %ds, delay now %.1fs", pause, self.crawl_delay)
+            self.recent.clear()
+            async with self._rate_lock:          # stops every worker during the pause
+                await asyncio.sleep(pause)
 
     async def fetch(self, url: str, render_hint: bool = False) -> Page:
         """render_hint: page is important (e.g. a funding listing), so render it with Chromium

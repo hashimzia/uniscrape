@@ -86,6 +86,8 @@ def url_score(url: str, anchor: str = "") -> float:
     s += sum(1 for k in URL_MEDIUM if k in u)
     s += sum(0.5 for k in URL_MEDIUM if k in a)
     s -= sum(3 for k in URL_NEGATIVE if k in u)
+    # not master's: PhD studentships and undergraduate funding still get read if linked, but last
+    s -= sum(6 for k in ("phd", "doctoral", "doctorate", "undergraduate", "/ug-", "foundation-year") if k in u)
     if u.endswith(".pdf"):
         s += 1 if s > 3 else -4  # only funding-looking PDFs are worth it
     return min(s, 20)
