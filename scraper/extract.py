@@ -44,8 +44,7 @@ RECORD = obj({
         "research_costs", "other")},
     "number_of_awards": S,
     "duration": S,
-    "eligibility": obj({k: S for k in ["fee_status", "nationality", "academic", "subject",
-                                       "experience", "english", "financial_need", "other"]}),
+    "eligibility": S,
     "programme_scope": enum("all_postgraduate", "all_masters", "department", "specific_courses",
                             "subject_area", "unspecified"),
     "programmes_text": S,
@@ -78,7 +77,7 @@ Rules:
 - amount_value: the main monetary amount as plain digits only (e.g. "10000"), "" if none or if the amount is only a percentage. amount_text: the amount as written, short.
 - deadline_date: ISO YYYY-MM-DD only when day, month and year are all determinable from the text (an academic year like 2027/28 with "January" deadline is NOT enough unless the year is stated). Otherwise "". deadline_text: the deadline as written.
 - application_url: a URL only if it literally appears in the text.
-- eligibility fields: short, faithful summaries of the stated criteria. fee_status covers Home/Overseas/EU/international fee status.
+- eligibility: every stated criterion in one string, each as a short faithful clause, separated by "; " (e.g. "Overseas fee status; first-class degree or equivalent; offer for a full-time MSc in the Department of Computing"). Cover fee status, nationality/residency, academic record, subject or course, experience, English, financial need and anything else stated. "" if none.
 - programme_scope: what programmes the award covers, per the text. courses: named courses if listed.
 - summary: one plain sentence describing the award.
 - evidence: 1-3 short verbatim quotes (max 25 words each) supporting the amount and eligibility.

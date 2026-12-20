@@ -169,6 +169,8 @@ a { color: inherit; }
 .facts dd { margin: 0; font-size: .95rem; }
 .facts dd.ns { color: var(--past); font-style: italic; }
 .d-section ul { margin: 0; padding-left: 1.1rem; }
+.criteria { margin: 0; padding-left: 1.1rem; }
+.criteria li { margin-bottom: .3rem; }
 .quote { font: italic 400 .98rem/1.5 var(--serif); color: var(--ink-2); border-left: 2px solid var(--seal); margin: 0 0 var(--s2); padding: .1rem 0 .1rem var(--s3); }
 .sources a { word-break: break-all; }
 .d-actions { display: flex; gap: var(--s3); flex-wrap: wrap; margin: var(--s5) 0; }

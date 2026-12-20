@@ -55,7 +55,7 @@ class FakeMessages:
                        benefits=[], courses=[], documents=[], evidence=[body[:60]],
                        funding_source="university", programme_scope="all_masters",
                        application_type="unknown",
-                       eligibility={k: "" for k in extract.RECORD["properties"]["eligibility"]["properties"]},
+                       eligibility="",
                        amount_value=money.group(1) if money else "", academic_year="2027/28")
             recs.append(rec)
         return SimpleNamespace(

@@ -23,9 +23,16 @@
     department: "Programmes in a department", specific_courses: "Specific courses",
     subject_area: "A subject area", unspecified: "",
   };
-  const ELIG = [["fee_status", "Fee status"], ["nationality", "Nationality"], ["academic", "Academic"],
+  // eligibility is one string of "; "-separated criteria (older data had separate fields)
+  const ELIG_OLD = [["fee_status", "Fee status"], ["nationality", "Nationality"], ["academic", "Academic"],
     ["subject", "Subject"], ["experience", "Experience"], ["english", "English"],
-    ["financial_need", "Financial need"], ["other", "Other"]];
+    ["financial_need", "Financial need"], ["other", ""]];
+  const eligText = (r) => {
+    const e = r.eligibility;
+    if (e && typeof e === "object")
+      return ELIG_OLD.map(([k, l]) => (e[k] ? (l ? `${l}: ${e[k]}` : e[k]) : "")).filter(Boolean).join("; ");
+    return (e || "").trim();
+  };
 
   const $ = (id) => document.getElementById(id);
   const el = {
@@ -79,14 +86,15 @@
     if (benefits.has("stipend") || benefits.has("living_costs")) bset.push("stipend");
     if (["accommodation", "travel", "research_costs", "other"].some((b) => benefits.has(b))) bset.push("extras");
 
-    const fee = (r.eligibility?.fee_status || "") + " " + (r.eligibility?.nationality || "");
+    r.eligibility = eligText(r);
+    const fee = r.eligibility;
     const fset = [];
-    if (/overseas|international|non-uk|outside the uk|non-eu/i.test(fee)) fset.push("overseas");
-    if (/\bhome\b|uk national|uk resident|uk student|british/i.test(fee)) fset.push("home");
+    if (/overseas|international (fee|student|applicant)|non-uk|outside the uk|non-eu/i.test(fee)) fset.push("overseas");
+    if (/home(-| )fee|home (student|status|applicant)|fee status: home|uk national|uk resident|british citizen/i.test(fee)) fset.push("home");
     if (!fset.length) fset.push("open");
 
     const levels = (r.degree_levels || []).filter((l) => LABELS.level[l]);
-    const elig = Object.values(r.eligibility || {}).join(" ");
+    const elig = r.eligibility;
     r._uni = r.university_slug || (DATA.universities.find((u) => u.name === r.university) || {}).slug || r.university;
     r._d = d; r._status = status; r._benefit = bset; r._fee = fset;
     r._level = levels.length ? levels : ["unspecified"];
@@ -317,8 +325,7 @@
     state.id = id;
     const m = money(r);
     const benefits = (r.benefits || []).map((b) => BENEFIT_TEXT[b]).filter(Boolean).join(", ");
-    const elig = ELIG.map(([k, l]) => [l, r.eligibility?.[k]]);
-    const anyElig = elig.some(([, v]) => v);
+    const criteria = (r.eligibility || "").split(/;\s+/).map((c) => c.trim()).filter(Boolean);
     const sources = (r.source_urls || []).map(safeUrl).filter(Boolean);
     const applyUrl = safeUrl(r.application_url);
     const scope = SCOPE_TEXT[r.programme_scope];
@@ -339,8 +346,7 @@
         fact("Academic year", r.academic_year) + fact("Renewal", r.renewal) +
         fact("Funded by", r.provider), "No further details on the source page.")}</section>
       <section class="d-section"><h3>Who can apply</h3>
-        ${anyElig ? `<dl class="facts">${elig.map(([l, v]) => fact(l, v)).join("")}</dl>
-          <p class="row-meta" style="margin-top:.5rem">Criteria not listed here aren't mentioned on the source page.</p>` : `<p class="row-meta">The source doesn't list eligibility criteria.</p>`}
+        ${criteria.length ? `<ul class="criteria">${criteria.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : `<p class="row-meta">The source doesn't list eligibility criteria.</p>`}
         ${r.restrictions ? `<p style="margin-top:.6rem"><strong>Restrictions:</strong> ${esc(r.restrictions)}</p>` : ""}
       </section>
       <section class="d-section"><h3>Courses covered</h3>
@@ -414,7 +420,7 @@
       ["Currency", (r) => currencyCode(r)], ["Covers", (r) => (r.benefits || []).map((b) => BENEFIT_TEXT[b]).join("; ")],
       ["Number of awards", (r) => r.number_of_awards], ["Deadline", (r) => r.deadline_date || r.deadline_text],
       ["Deadline status", (r) => LABELS.status[r._status]],
-      ...ELIG.map(([k, l]) => [`Eligibility: ${l}`, (r) => r.eligibility?.[k]]),
+      ["Eligibility", (r) => r.eligibility],
       ["Course scope", (r) => SCOPE_TEXT[r.programme_scope]], ["Courses", (r) => (r.courses || []).join("; ")],
       ["Programmes", (r) => r.programmes_text], ["How to apply", (r) => LABELS.apply[r.application_type]],
       ["Application process", (r) => r.application_process], ["Application URL", (r) => r.application_url],

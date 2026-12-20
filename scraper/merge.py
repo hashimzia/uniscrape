@@ -40,8 +40,26 @@ def filled(r: dict) -> int:
     return n
 
 
+ELIG_LABELS = {"fee_status": "Fee status", "nationality": "Nationality", "academic": "Academic",
+               "subject": "Subject", "experience": "Experience", "english": "English",
+               "financial_need": "Financial need", "other": ""}
+
+
+def eligibility_text(e) -> str:
+    """One eligibility string. Older records stored separate fields; join those."""
+    if isinstance(e, dict):
+        parts = []
+        for k, label in ELIG_LABELS.items():
+            v = (e.get(k) or "").strip()
+            if v:
+                parts.append(f"{label}: {v}" if label else v)
+        return "; ".join(parts)
+    return (e or "").strip()
+
+
 def clean(r: dict) -> dict:
     r = dict(r)
+    r["eligibility"] = eligibility_text(r.get("eligibility"))
     r["academic_year"] = norm_year(r.get("academic_year", "")) or r.get("academic_year", "")
     # amount_value -> number
     digits = re.sub(r"[^\d.]", "", r.get("amount_value") or "")
@@ -79,9 +97,7 @@ def merge_records(records: list[dict], university: str, uni_url: str, scraped_at
         best, other = (r, base) if filled(r) > filled(base) else (base, r)
         merged = dict(best)
         for k, v in other.items():
-            if isinstance(v, dict):
-                merged[k] = {kk: merged[k].get(kk) or vv for kk, vv in v.items()}
-            elif not merged.get(k) and v:
+            if not merged.get(k) and v:
                 merged[k] = v
         for k in ("source_urls", "evidence", "courses", "documents", "benefits", "degree_levels"):
             merged[k] = list(dict.fromkeys((best.get(k) or []) + (other.get(k) or [])))
