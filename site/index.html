@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scholarship Atlas</title>
+<meta name="description" content="Search master's scholarships collected from university websites, with links back to every source.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+
+<header class="top">
+  <div class="brand">
+    <h1>Scholarship Atlas</h1>
+    <p id="tagline" class="tagline">Loading awards…</p>
+  </div>
+  <label class="search">
+    <span class="visually-hidden">Search scholarships</span>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Search by award, university, course, eligibility…">
+  </label>
+</header>
+
+<div class="layout">
+  <aside class="filters" id="filters" aria-label="Filters">
+    <button class="filters-toggle" id="filtersToggle" aria-expanded="false">Filters</button>
+    <div class="filters-body" id="filtersBody">
+      <fieldset>
+        <legend>University</legend>
+        <select id="fUni"><option value="">All universities</option></select>
+      </fieldset>
+      <fieldset>
+        <legend>Deadline</legend>
+        <div class="chips" id="fStatus"></div>
+      </fieldset>
+      <fieldset>
+        <legend>What it covers</legend>
+        <div class="chips" id="fBenefit"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Fee status</legend>
+        <div class="chips" id="fFee"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Course type</legend>
+        <div class="chips" id="fLevel"></div>
+      </fieldset>
+      <fieldset>
+        <legend>How you apply</legend>
+        <div class="chips" id="fApply"></div>
+      </fieldset>
+      <button class="link-btn" id="clearAll" type="button">Clear filters</button>
+    </div>
+  </aside>
+
+  <main id="results" tabindex="-1">
+    <div class="toolbar">
+      <p id="count" class="count" aria-live="polite"></p>
+      <div class="toolbar-actions">
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="relevance">Best match</option>
+            <option value="deadline">Deadline, soonest</option>
+            <option value="amount">Amount, highest</option>
+            <option value="name">Name, A–Z</option>
+            <option value="university">University</option>
+          </select>
+        </label>
+        <button class="btn-quiet" id="exportCsv" type="button">Download CSV</button>
+      </div>
+    </div>
+
+    <div class="ledger-head" aria-hidden="true">
+      <span>Award</span><span>Deadline</span><span class="num">Funding</span>
+    </div>
+    <ol id="list" class="ledger"></ol>
+    <div id="empty" class="empty" hidden></div>
+    <button id="more" class="btn-quiet more" type="button" hidden>Show more</button>
+  </main>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
+  <div class="detail-inner" id="detailInner"></div>
+</aside>
+
+<footer class="foot">
+  <p>Collected automatically from public university pages. Always confirm details on the official source before applying.</p>
+  <p id="universitiesLine"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
