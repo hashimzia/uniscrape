@@ -7,7 +7,7 @@
   const SOON_DAYS = 30;
 
   const LABELS = {
-    status: { ahead: "Deadline ahead", soon: "Closing within 30 days", past: "Deadline passed", none: "No date given" },
+    status: { ahead: "Deadline ahead", soon: "Closing within 30 days", past: "Deadline passed", none: "No exact date" },
     benefit: { full_tuition: "Full tuition", partial_tuition: "Partial tuition", stipend: "Living costs / stipend", extras: "Travel, housing or other" },
     fee: { overseas: "Overseas / international", home: "Home (UK)", open: "Not restricted / not stated" },
     level: { masters_taught: "Taught master's", masters_research: "Research master's", postgraduate_unspecified: "Any postgraduate", unspecified: "Not stated" },
@@ -32,12 +32,15 @@
     q: $("q"), list: $("list"), count: $("count"), empty: $("empty"), more: $("more"),
     sort: $("sort"), uni: $("fUni"), tagline: $("tagline"), detail: $("detail"),
     detailInner: $("detailInner"), scrim: $("scrim"), uniLine: $("universitiesLine"),
+    home: $("home"), grid: $("uniGrid"), homeEmpty: $("homeEmpty"), browse: $("browse"),
+    uniHead: $("uniHead"), uniFilter: $("uniFilter"),
   };
   const groups = { status: $("fStatus"), benefit: $("fBenefit"), fee: $("fFee"), level: $("fLevel"), apply: $("fApply") };
 
   let DATA = { scholarships: [], universities: [] };
   let state = { q: "", uni: "", sort: "relevance", status: [], benefit: [], fee: [], level: [], apply: [], id: "" };
   let shown = PAGE;
+  let UNIS = {};               // slug -> university info
   let lastFocus = null;
 
   // ---------------------------------------------------------------- helpers
@@ -84,6 +87,7 @@
 
     const levels = (r.degree_levels || []).filter((l) => LABELS.level[l]);
     const elig = Object.values(r.eligibility || {}).join(" ");
+    r._uni = r.university_slug || (DATA.universities.find((u) => u.name === r.university) || {}).slug || r.university;
     r._d = d; r._status = status; r._benefit = bset; r._fee = fset;
     r._level = levels.length ? levels : ["unspecified"];
     r._apply = [LABELS.apply[r.application_type] ? r.application_type : "unknown"];
@@ -99,7 +103,7 @@
   function matches(r, skipGroup) {
     const t = tokens();
     if (t.length && !t.every((w) => r._text.includes(w))) return false;
-    if (state.uni && r.university !== state.uni) return false;
+    if (state.uni && r._uni !== state.uni) return false;
     for (const g of Object.keys(groups)) {
       if (g === skipGroup || !state[g].length) continue;
       const vals = g === "status" ? [r._status] : r["_" + g];
@@ -162,11 +166,12 @@
   }
   function deadlineCell(r) {
     const when = r._d ? fmtDate(r._d) : clip(r.deadline_text, 42) || "Not stated";
-    return `<span class="when">${esc(when)}</span><span class="state ${r._status}">${esc(LABELS.status[r._status])}</span>`;
+    const label = r._status === "none" && r.deadline_text ? "Year or day not stated" : LABELS.status[r._status];
+    return `<span class="when">${esc(when)}</span><span class="state ${r._status}">${esc(label)}</span>`;
   }
 
   function rowHtml(r) {
-    const meta = [r.university, r.department, r.academic_year].filter(Boolean).join(", ");
+    const meta = [state.uni ? "" : r.university, r.department, r.academic_year].filter(Boolean).join(", ");
     const tags = [];
     const scope = SCOPE_TEXT[r.programme_scope];
     if (r.courses?.length) tags.push(r.courses.length === 1 ? r.courses[0] : `${r.courses.length} named courses`);
@@ -182,10 +187,89 @@
       <span class="amount">${amountCell(r)}</span></button></li>`;
   }
 
+  const filtersActive = () => Object.keys(groups).some((g) => state[g].length);
+  const isHome = () => !state.uni && !state.q && !filtersActive();
+  const ago = (iso) => {
+    if (!iso) return "";
+    const days = Math.floor((TODAY - new Date(new Date(iso).toDateString())) / 864e5);
+    return days <= 0 ? "today" : days === 1 ? "yesterday" : days < 30 ? `${days} days ago` : fmtDate(new Date(iso));
+  };
+
+  function uniStats(slug) {
+    const recs = DATA.scholarships.filter((r) => r._uni === slug);
+    const by = (s) => recs.filter((r) => r._status === s).length;
+    const top = recs.filter((r) => r.amount_value != null).sort((a, b) => b.amount_value - a.amount_value)[0];
+    return { recs, ahead: by("ahead") + by("soon"), soon: by("soon"), past: by("past"), none: by("none"), top };
+  }
+
+  function renderHome() {
+    const unis = DATA.universities;
+    if (!unis.length) {
+      el.grid.innerHTML = "";
+      el.homeEmpty.hidden = false;
+      el.homeEmpty.innerHTML = `<h2>No universities scraped yet</h2>
+        <p>Open the repository on GitHub, go to <strong>Actions → Scrape university → Run workflow</strong>, and paste a university homepage such as <code>https://www.imperial.ac.uk/</code>.</p>
+        <p>Each scrape appears here as its own entry when the run finishes.</p>`;
+      return;
+    }
+    el.homeEmpty.hidden = true;
+    el.grid.innerHTML = unis.map((u) => {
+      const s = uniStats(u.slug);
+      const url = safeUrl(u.url);
+      const details = [
+        u.pages_fetched != null ? `${u.pages_fetched.toLocaleString()} pages checked` : "",
+        u.pdfs ? `${u.pdfs} PDFs` : "",
+        u.cost_usd != null ? `$${u.cost_usd.toFixed(2)} extraction` : "",
+        u.seconds ? `${Math.round(u.seconds / 60)} min` : "",
+      ].filter(Boolean).join(", ");
+      return `<li class="uni">
+        <button type="button" class="uni-open" data-uni="${esc(u.slug)}" aria-label="Open ${esc(u.name)}, ${s.recs.length} awards">
+          <span class="uni-name">${esc(u.name)}</span>
+          <span class="uni-host">${esc(host(url || u.url))}</span>
+          <span class="uni-count"><strong>${s.recs.length.toLocaleString()}</strong> ${s.recs.length === 1 ? "award" : "awards"}</span>
+          <span class="uni-facts">
+            <span><b>${s.ahead}</b> deadline ahead${s.soon ? `, <b class="soon">${s.soon}</b> closing within 30 days` : ""}</span>
+            <span><b>${s.none}</b> with no date, <b>${s.past}</b> passed</span>
+            ${s.top ? `<span>Largest listed: <b class="money">${esc(money(s.top))}</b></span>` : ""}
+          </span>
+          <span class="uni-scrape">Scraped ${esc(ago(u.scraped_at))}${details ? `. ${esc(details)}` : ""}</span>
+        </button>
+      </li>`;
+    }).join("");
+  }
+
+  function renderUniHead() {
+    if (state.uni) {
+      const u = UNIS[state.uni] || { name: state.uni };
+      const url = safeUrl(u.url);
+      const n = DATA.scholarships.filter((r) => r._uni === state.uni).length;
+      el.uniHead.innerHTML = `<button type="button" class="back" data-home>All universities</button>
+        <h2>${esc(u.name)}</h2>
+        <p>${n.toLocaleString()} awards found${u.pages_fetched != null ? ` across ${u.pages_fetched.toLocaleString()} pages` : ""}, scraped ${esc(u.scraped_at ? fmtDate(new Date(u.scraped_at)) : "")}.
+        ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(host(url))}</a>` : ""}</p>`;
+    } else {
+      el.uniHead.innerHTML = `<button type="button" class="back" data-home>All universities</button>
+        <h2>Searching all universities</h2>`;
+    }
+    el.uniHead.hidden = false;
+  }
+
   function render() {
+    const home = isHome();
+    el.home.hidden = !home;
+    el.browse.hidden = home;
+    if (home) {
+      el.q.placeholder = "Search all universities…";
+      renderHome();
+      writeHash();
+      return;
+    }
+    renderUniHead();
+    el.uniFilter.hidden = !!state.uni;
+    el.q.placeholder = state.uni ? `Search ${(UNIS[state.uni] || {}).name || "this university"}…` : "Search all universities…";
     const rows = sorted(DATA.scholarships.filter((r) => matches(r)));
     renderChips();
-    const total = DATA.scholarships.length;
+    const total = state.uni ? DATA.scholarships.filter((r) => r._uni === state.uni).length : DATA.scholarships.length;
     el.count.innerHTML = total
       ? `<strong>${rows.length.toLocaleString()}</strong> of ${total.toLocaleString()} awards`
       : "";
@@ -346,17 +430,42 @@
       if (again) again.focus();
       return;
     }
+    const tile = e.target.closest(".uni-open");
+    if (tile) return go({ uni: tile.dataset.uni });
+    if (e.target.closest("[data-home]") || e.target.id === "homeLink") { e.preventDefault(); return go({ uni: "" }, true); }
     const row = e.target.closest(".row");
     if (row) return openDetail(row.dataset.id);
     if (e.target.closest("[data-close]") || e.target === el.scrim) return closeDetail();
     if (e.target.closest("[data-clear]") || e.target.id === "clearAll") {
       Object.keys(groups).forEach((g) => (state[g] = []));
-      state.uni = ""; el.uni.value = "";
       if (e.target.closest("[data-clear]")) { state.q = ""; el.q.value = ""; }
       shown = PAGE; render();
     }
   });
   el.more.addEventListener("click", () => { shown += PAGE; render(); });
+
+  // moving between home and a university is a real navigation, so Back works
+  function go({ uni }, clearAll = false) {
+    state.uni = uni;
+    if (clearAll) { state.q = ""; el.q.value = ""; Object.keys(groups).forEach((g) => (state[g] = [])); }
+    el.uni.value = uni;
+    shown = PAGE;
+    history.pushState(null, "", location.pathname + location.search);
+    render();
+    window.scrollTo(0, 0);
+    if (!uni) { const t = el.grid.querySelector(".uni-open"); if (t) t.focus({ preventScroll: true }); }
+    else el.uniHead.querySelector("h2")?.setAttribute("tabindex", "-1"), el.uniHead.querySelector("h2")?.focus({ preventScroll: true });
+  }
+  window.addEventListener("popstate", () => {
+    readHash();
+    el.q.value = state.q; el.sort.value = state.sort; el.uni.value = state.uni;
+    closeDetailSilently();
+    render();
+    if (state.id) openDetail(state.id, false);
+  });
+  function closeDetailSilently() {
+    el.detail.hidden = true; el.scrim.hidden = true; document.body.style.overflow = "";
+  }
   $("exportCsv").addEventListener("click", exportCsv);
   $("filtersToggle").addEventListener("click", (e) => {
     const f = $("filters"); const open = !f.classList.contains("open");
@@ -380,18 +489,17 @@
     .catch(() => ({ scholarships: [], universities: [] }))
     .then((d) => {
       DATA = d;
+      DATA.universities = d.universities || [];
+      DATA.universities.forEach((u) => (UNIS[u.slug] = u));
       DATA.scholarships = (d.scholarships || []).map(derive);
-      const unis = d.universities || [];
+      const unis = DATA.universities;
       el.uni.innerHTML = `<option value="">All universities</option>` +
-        unis.map((u) => `<option value="${esc(u.name)}">${esc(u.name)} (${u.count})</option>`).join("");
+        unis.map((u) => `<option value="${esc(u.slug)}">${esc(u.name)} (${u.count})</option>`).join("");
       const updated = d.generated_at ? fmtDate(new Date(d.generated_at)) : "";
       el.tagline.textContent = DATA.scholarships.length
         ? `${DATA.scholarships.length.toLocaleString()} master's awards from ${unis.length} ${unis.length === 1 ? "university" : "universities"}. Updated ${updated}.`
         : "Master's scholarships, collected from university websites";
-      el.uniLine.innerHTML = unis.length ? "Universities: " + unis.map((u) => {
-        const url = safeUrl(u.url);
-        return `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(u.name)}</a>, last checked ${esc(fmtDate(new Date(u.scraped_at)))}`;
-      }).join("; ") : "";
+      el.uniLine.textContent = "";
       readHash();
       el.q.value = state.q; el.sort.value = state.sort; el.uni.value = state.uni;
       render();

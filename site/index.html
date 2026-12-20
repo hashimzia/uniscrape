@@ -15,21 +15,27 @@
 
 <header class="top">
   <div class="brand">
-    <h1>Scholarship Atlas</h1>
+    <h1><a href="#" id="homeLink">Scholarship Atlas</a></h1>
     <p id="tagline" class="tagline">Loading awards…</p>
   </div>
   <label class="search">
     <span class="visually-hidden">Search scholarships</span>
     <input id="q" type="search" autocomplete="off" spellcheck="false"
-           placeholder="Search by award, university, course, eligibility…">
+           placeholder="Search all universities…">
   </label>
 </header>
 
-<div class="layout">
+<section class="home" id="home" hidden aria-labelledby="homeTitle">
+  <h2 class="visually-hidden" id="homeTitle">Universities</h2>
+  <ul class="uni-grid" id="uniGrid"></ul>
+  <div id="homeEmpty" class="empty" hidden></div>
+</section>
+
+<div class="layout" id="browse" hidden>
   <aside class="filters" id="filters" aria-label="Filters">
     <button class="filters-toggle" id="filtersToggle" aria-expanded="false">Filters</button>
     <div class="filters-body" id="filtersBody">
-      <fieldset>
+      <fieldset id="uniFilter">
         <legend>University</legend>
         <select id="fUni"><option value="">All universities</option></select>
       </fieldset>
@@ -58,6 +64,7 @@
   </aside>
 
   <main id="results" tabindex="-1">
+    <div class="uni-head" id="uniHead" hidden></div>
     <div class="toolbar">
       <p id="count" class="count" aria-live="polite"></p>
       <div class="toolbar-actions">

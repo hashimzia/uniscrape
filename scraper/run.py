@@ -55,8 +55,13 @@ def rebuild_site():
         d = load_json(DATA_DIR / "universities" / f"{u['slug']}.json", None)
         if not d:
             continue
+        st = d.get("stats", {})
         unis.append({k: d[k] for k in ("name", "url", "slug", "scraped_at")}
-                    | {"count": len(d["scholarships"]), "pages_fetched": d["stats"]["pages_fetched"]})
+                    | {"count": len(d["scholarships"])}
+                    | {k: st.get(k) for k in ("pages_fetched", "pages_relevant", "pdfs", "llm_calls",
+                                              "cost_usd", "seconds", "llm_failures")})
+        for r in d["scholarships"]:
+            r["university_slug"] = d["slug"]
         all_recs.extend(d["scholarships"])
     write_json(SITE_DATA, {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                            "universities": unis, "scholarships": all_recs})
