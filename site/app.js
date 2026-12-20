@@ -402,9 +402,13 @@
   }
 
   // ---------------------------------------------------------------- CSV
-  function exportCsv() {
+  // minimal (default) export leaves these out; "Full CSV" keeps everything
+  const FULL_ONLY = new Set(["Amount value", "Number of awards", "Deadline status", "Course scope",
+    "Application URL", "Summary"]);
+
+  function exportCsv(full = false) {
     const rows = window._visible || [];
-    const cols = [
+    const allCols = [
       ["University", (r) => r.university], ["Scholarship", (r) => r.name], ["Department", (r) => r.department],
       ["Academic year", (r) => r.academic_year], ["Amount", (r) => r.amount_text], ["Amount value", (r) => r.amount_value ?? ""],
       ["Currency", (r) => currencyCode(r)], ["Covers", (r) => (r.benefits || []).map((b) => BENEFIT_TEXT[b]).join("; ")],
@@ -416,11 +420,12 @@
       ["Application process", (r) => r.application_process], ["Application URL", (r) => r.application_url],
       ["Summary", (r) => r.summary], ["Source", (r) => (r.source_urls || []).join(" ")], ["Last seen", (r) => r.last_seen],
     ];
+    const cols = full ? allCols : allCols.filter(([name]) => !FULL_ONLY.has(name));
     const q = (v) => { const s = String(v ?? ""); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
     const csv = [cols.map((c) => q(c[0])).join(","), ...rows.map((r) => cols.map((c) => q(c[1](r))).join(","))].join("\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" }));
-    a.download = `scholarships-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `scholarships${full ? "-full" : ""}-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
@@ -476,7 +481,8 @@
   function closeDetailSilently() {
     el.detail.hidden = true; el.scrim.hidden = true; document.body.style.overflow = "";
   }
-  $("exportCsv").addEventListener("click", exportCsv);
+  $("exportCsv").addEventListener("click", () => exportCsv(false));
+  $("exportCsvFull").addEventListener("click", () => exportCsv(true));
   $("filtersToggle").addEventListener("click", (e) => {
     const f = $("filters"); const open = !f.classList.contains("open");
     f.classList.toggle("open", open); e.currentTarget.setAttribute("aria-expanded", open);
