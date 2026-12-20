@@ -170,6 +170,16 @@
     return `<span class="when">${esc(when)}</span><span class="state ${r._status}">${esc(label)}</span>`;
   }
 
+  // every row links straight to the page(s) the details were taken from
+  function sourceLine(r) {
+    const urls = (r.source_urls || []).map(safeUrl).filter(Boolean);
+    if (!urls.length) return "";
+    const u = new URL(urls[0]);
+    const label = host(urls[0]) + decodeURIComponent(u.pathname).replace(/\/$/, "");
+    const more = urls.length > 1 ? ` <span class="src-more">and ${urls.length - 1} more ${urls.length === 2 ? "page" : "pages"}</span>` : "";
+    return `<p class="row-source">Source: <a href="${esc(urls[0])}" target="_blank" rel="noopener" title="${esc(urls[0])}">${esc(clip(label, 90))}</a>${more}</p>`;
+  }
+
   function rowHtml(r) {
     const meta = [state.uni ? "" : r.university, r.department, r.academic_year].filter(Boolean).join(", ");
     const tags = [];
@@ -184,7 +194,7 @@
       ${r.summary ? `<span class="row-summary">${esc(r.summary)}</span>` : ""}
       ${tags.length ? `<span class="tags">${tags.map((t) => `<span class="tag">${esc(clip(t, 60))}</span>`).join("")}</span>` : ""}</span>
       <span class="deadline">${deadlineCell(r)}</span>
-      <span class="amount">${amountCell(r)}</span></button></li>`;
+      <span class="amount">${amountCell(r)}</span></button>${sourceLine(r)}</li>`;
   }
 
   const filtersActive = () => Object.keys(groups).some((g) => state[g].length);
