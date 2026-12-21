@@ -1,11 +1,11 @@
 {
  "university": "Imperial College London",
  "url": "https://www.imperial.ac.uk/",
- "scraped_at": "2026-12-20T17:56:18+00:00",
+ "scraped_at": "2026-12-21T08:51:18+00:00",
  "pages_fetched": 800,
  "pages_relevant": 568,
  "pdfs": 10,
- "sitemap_urls": 25119,
+ "sitemap_urls": 25118,
  "candidate_sections": 674,
  "errors": {
   "HTTP 404": 39
@@ -13,7 +13,7 @@
  "candidate_chars": 2651214,
  "est_tokens_in": 812048,
  "stop_reason": "page budget (800) reached",
- "robots": "https://blogs.imperial.ac.uk/robots.txt: Crawl-delay=not set, Request-rate=not set, 1 Disallow rules, 0 sitemaps; using 1.0s between requests",
+ "robots": "https://www.imperial.ac.uk/robots.txt: Crawl-delay=not set, Request-rate=not set, 182 Disallow rules, 3 sitemaps; using 1.00s between requests",
  "skipped_low_yield": 792,
  "pruned_sections": [
   "/study/courses (0/30 useful)"
@@ -637,14 +637,14 @@
   "https://www.imperial.ac.uk/study/visit/events/global-hackathons/hackathon-hong-kong-macau/high-school/prizes-awards/",
   "https://www.imperial.ac.uk/study/visit/events/global-hackathons/hackathon-hong-kong-macau/university-professional/prizes-awards/"
  ],
- "llm_calls": 93,
+ "llm_calls": 1,
  "llm_failures": 0,
  "llm_errors": [],
- "cached_sections": 0,
- "new_sections": 674,
- "input_tokens": 1218628,
- "output_tokens": 361656,
- "cost_usd": 0.3027,
+ "cached_sections": 673,
+ "new_sections": 1,
+ "input_tokens": 2770,
+ "output_tokens": 10,
+ "cost_usd": 0.0003,
  "scholarships": 262,
- "seconds": 1136
+ "seconds": 828
 }

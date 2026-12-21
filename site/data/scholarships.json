@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T18:54:03+00:00",
+ "generated_at": "2026-12-21T09:05:06+00:00",
  "universities": [
   {
    "name": "Imperial College London",
    "url": "https://www.imperial.ac.uk/",
    "slug": "imperial-ac-uk",
-   "scraped_at": "2026-12-20T17:56:18+00:00",
+   "scraped_at": "2026-12-21T08:51:18+00:00",
    "count": 262,
    "pages_fetched": 800,
    "pages_relevant": 568,
    "pdfs": 10,
-   "llm_calls": 93,
-   "cost_usd": 0.3027,
-   "seconds": 1136,
+   "llm_calls": 1,
+   "cost_usd": 0.0003,
+   "seconds": 828,
    "llm_failures": 0
   }
  ],
@@ -65,7 +65,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3177db8b06f1",
    "university_slug": "imperial-ac-uk"
   },
@@ -116,7 +116,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "81d3dfc7dcfe",
    "university_slug": "imperial-ac-uk"
   },
@@ -177,7 +177,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7bb7d564cc2f",
    "university_slug": "imperial-ac-uk"
   },
@@ -224,7 +224,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "399148ae6ae8",
    "university_slug": "imperial-ac-uk"
   },
@@ -270,7 +270,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "581d2dc46581",
    "university_slug": "imperial-ac-uk"
   },
@@ -314,7 +314,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b6bff1911468",
    "university_slug": "imperial-ac-uk"
   },
@@ -363,7 +363,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2e5cb018b77b",
    "university_slug": "imperial-ac-uk"
   },
@@ -411,7 +411,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "193339e754bc",
    "university_slug": "imperial-ac-uk"
   },
@@ -459,7 +459,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f4f4ff9350b1",
    "university_slug": "imperial-ac-uk"
   },
@@ -511,7 +511,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "923959c30c7d",
    "university_slug": "imperial-ac-uk"
   },
@@ -560,7 +560,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "78a69f9262b6",
    "university_slug": "imperial-ac-uk"
   },
@@ -617,7 +617,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "36d89023bf5e",
    "university_slug": "imperial-ac-uk"
   },
@@ -663,7 +663,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "af9cd607cb04",
    "university_slug": "imperial-ac-uk"
   },
@@ -713,7 +713,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "37ec823ec3b9",
    "university_slug": "imperial-ac-uk"
   },
@@ -763,7 +763,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "890ec9c980d2",
    "university_slug": "imperial-ac-uk"
   },
@@ -811,7 +811,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "fff2ef1b5056",
    "university_slug": "imperial-ac-uk"
   },
@@ -859,7 +859,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "19c884aa5685",
    "university_slug": "imperial-ac-uk"
   },
@@ -904,7 +904,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a51fceeef0d1",
    "university_slug": "imperial-ac-uk"
   },
@@ -954,7 +954,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4fc6d69cd170",
    "university_slug": "imperial-ac-uk"
   },
@@ -1014,7 +1014,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "771e93a45a95",
    "university_slug": "imperial-ac-uk"
   },
@@ -1062,7 +1062,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "56e231b03edf",
    "university_slug": "imperial-ac-uk"
   },
@@ -1106,7 +1106,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6ab540572651",
    "university_slug": "imperial-ac-uk"
   },
@@ -1153,7 +1153,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "187d1b8c9f29",
    "university_slug": "imperial-ac-uk"
   },
@@ -1200,7 +1200,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "17692773d74a",
    "university_slug": "imperial-ac-uk"
   },
@@ -1244,7 +1244,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4ce5c1c8ad68",
    "university_slug": "imperial-ac-uk"
   },
@@ -1294,7 +1294,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8c5ab8dfcc9e",
    "university_slug": "imperial-ac-uk"
   },
@@ -1338,7 +1338,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c148317c9a71",
    "university_slug": "imperial-ac-uk"
   },
@@ -1382,7 +1382,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "79df7276bfc7",
    "university_slug": "imperial-ac-uk"
   },
@@ -1430,7 +1430,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6251c2545c91",
    "university_slug": "imperial-ac-uk"
   },
@@ -1474,7 +1474,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c982361bf328",
    "university_slug": "imperial-ac-uk"
   },
@@ -1523,7 +1523,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5238f63599e0",
    "university_slug": "imperial-ac-uk"
   },
@@ -1571,7 +1571,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "eee65c945da4",
    "university_slug": "imperial-ac-uk"
   },
@@ -1618,7 +1618,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8bab14879234",
    "university_slug": "imperial-ac-uk"
   },
@@ -1662,7 +1662,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "cd934830ebeb",
    "university_slug": "imperial-ac-uk"
   },
@@ -1708,19 +1708,19 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ad7993bcce49",
    "university_slug": "imperial-ac-uk"
   },
   {
-   "name": "CMA CGM Excellence Fund for Education scholarships (Lebanese awards)",
+   "name": "CMA CGM Excellence Fund for Education scholarships (Non-Lebanese awards)",
    "provider": "CMA CGM",
    "funding_source": "external",
    "degree_levels": [
     "masters_taught"
    ],
    "academic_year": "2026/27",
-   "summary": "Full overseas tuition fees plus an annual stipend of £19,500 for three Lebanese nationals from financially disadvantaged backgrounds starting a one-year full-time Master's.",
+   "summary": "Full overseas tuition fees plus an annual stipend of £19,500 for three students from Least Developed Countries starting one of twelve listed one-year full-time Master's courses.",
    "amount_text": "Full tuition fees (overseas rate) and annual stipend of £19,500",
    "amount_value": 19500.0,
    "currency": "GBP",
@@ -1730,9 +1730,9 @@
    ],
    "number_of_awards": "3",
    "duration": "one year",
-   "eligibility": "Fee status: Overseas; Nationality: Lebanese nationals ordinarily resident in Lebanon; Academic: Offer for one-year full-time Master's from Faculty of Engineering, Faculty of Natural Sciences, Imperial Business School (except MBA) or Science Communication Unit; not Faculty of Medicine; Subject: Engineering, natural sciences, business and science communication; Experience: No international exposure through study outside Lebanon; English: Must meet Imperial English entry requirements by 30 June 2026; Financial need: Demonstrate financially disadvantaged background; Available to commence studies in the UK by Autumn 2026; new entrants only",
-   "programme_scope": "all_masters",
-   "programmes_text": "One-year full-time Master's from Faculty of Engineering, Faculty of Natural Sciences, Imperial Business School (except MBA) or Science Communication Unit",
+   "eligibility": "Fee status: Overseas; Nationality: Nationals ordinarily resident in a Least Developed Country (OECD list); Academic: Offer for one of twelve listed one-year full-time eligible Master's courses; Subject: Environmental engineering, transport, AI, renewable energy, business and management; Experience: No international exposure through study outside their country; English: Must meet Imperial English entry requirements by 30 June 2026; Available to commence studies in the UK by Autumn 2026; new entrants only",
+   "programme_scope": "specific_courses",
+   "programmes_text": "Twelve listed one-year full-time Master's courses across Civil Engineering, Computing, Earth Science and Engineering, and Imperial Business School",
    "courses": [
     "MSc Environmental Engineering",
     "MSc Transport",
@@ -1755,35 +1755,35 @@
    "deadline_text": "04/03/2026 (Closed)",
    "deadline_date": "2026-03-04",
    "opening_date": "",
-   "selection_criteria": "Academic merit or potential; demonstrated financial disadvantage",
+   "selection_criteria": "Academic merit or potential; meet the spirit of the award",
    "renewal": "",
-   "restrictions": "Not eligible for MBA, joint courses, courses over one year, Faculty of Medicine, or those with international exposure; new entrants only; award cannot be deferred",
+   "restrictions": "Only the listed courses are eligible; new entrants only; award cannot be deferred",
    "evidence": [
     "Each CMA CGM Excellence Fund for Education scholarship covers full (overseas) tuition fees and provides an annual stipend of £19,500.",
-    "be able to demonstrate that you have come from a financially disadvantaged background",
-    "Please note that the 12 courses listed below are the only courses eligible for this scholarship."
+    "Please note that the 12 courses listed below are the only courses eligible for this scholarship.",
+    "be able to demonstrate that you have come from a financially disadvantaged background"
    ],
    "source_urls": [
-    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/cma-cgm-excellence-fund-for-education-scholarships-lebanese-awards-20262027.php",
-    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/cma-cgm-excellence-fund-for-education-scholarships-non-lebanese-awards-20262027.php"
+    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/cma-cgm-excellence-fund-for-education-scholarships-non-lebanese-awards-20262027.php",
+    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/cma-cgm-excellence-fund-for-education-scholarships-lebanese-awards-20262027.php"
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e5e3ef9336b2",
    "university_slug": "imperial-ac-uk"
   },
   {
    "name": "COLFUTURO & Imperial College London Joint Graduate Loan-Scholarship",
-   "provider": "COLFUTURO / Imperial College London",
+   "provider": "COLFUTURO and Imperial College London",
    "funding_source": "external",
    "degree_levels": [
     "masters_taught",
     "masters_research"
    ],
    "academic_year": "2026/27",
-   "summary": "Imperial covers 25% of tuition fees for up to eight Colombian students selected for the COLFUTURO Programa Crédito Beca loan-scholarship for a one-year Master's.",
-   "amount_text": "25% of tuition fees (COLFUTURO loan-scholarship of up to $50,000 USD)",
+   "summary": "Imperial covers 25% of tuition fees for up to eight Colombian students who also receive a COLFUTURO loan-scholarship of up to $50,000 USD for a one-year full-time Master's.",
+   "amount_text": "Imperial 25% of tuition and COLFUTURO up to $50,000",
    "amount_value": null,
    "currency": "USD",
    "benefits": [
@@ -1792,35 +1792,35 @@
    ],
    "number_of_awards": "8",
    "duration": "one year",
-   "eligibility": "Nationality: Colombian students selected as COLFUTURO Programa Crédito Beca beneficiaries; Academic: Admitted to a one-year full-time Master's course; Subject: One-year full-time Master's courses, excluding MBAs and joint MA (RCA)/MSc Global Innovation Design; Must receive offer of admission from Imperial for 2026-27 by 19 May 2026 and formalise COLFUTURO offer by 31 July 2026",
+   "eligibility": "Nationality: Colombian students; Academic: Admitted to a one-year full-time Master's course for 2026-27; Successful COLFUTURO Programa Crédito Beca application; offer from Imperial by 19 May 2026; new entrants only",
    "programme_scope": "all_masters",
-   "programmes_text": "Any one-year full-time Master's level programme, excluding MBAs and the joint MA (RCA) / MSc Global Innovation Design (GID) or any other jointly run program.",
+   "programmes_text": "Any one-year full-time Master's programme excluding MBAs and joint MA (RCA) / MSc Global Innovation Design (GID) or other jointly run programmes",
    "courses": [],
    "department": "",
    "application_type": "separate_application",
-   "application_process": "Apply directly to COLFUTURO, then apply to Imperial's course via the application portal and contact scholarships@imperial.ac.uk for questions.",
+   "application_process": "Apply directly to COLFUTURO, then apply to Imperial through the application portal and obtain an offer by 19 May 2026.",
    "documents": [],
    "application_url": "",
-   "deadline_text": "Scholarship closed for 2026 entry; COLFUTURO applications closed 2 March 2026",
+   "deadline_text": "02/03/2026 (Closed); COLFUTURO applications close 23:59 Colombia time on 2 March 2026",
    "deadline_date": "2026-03-02",
    "opening_date": "",
-   "selection_criteria": "Imperial Selection Panel assesses applications on academic merit and/or potential",
+   "selection_criteria": "Selection by COLFUTURO; Imperial Selection Panel assesses academic merit and/or potential",
    "renewal": "",
-   "restrictions": "Closed for 2026 entry",
+   "restrictions": "Available to new entrants only; offer conditional on formalising COLFUTURO offer by 31 July 2026",
    "evidence": [
     "Imperial College London will cover 25% of tuition fees for a maximum of eight eligible students",
+    "COLFUTURO offers each student a Scholarship-Loan of up to $50,000 USD.",
     "COLFUTURO offers each student a Scholarship-Loan of up to $50,000 USD",
-    "Imperial College London is offering Joint Graduate Loan-Scholarships, in partnership with COLFUTURO, to up to eight Colombian students admitted to a one-year full-time Master's course for the 2026-27 academic year.",
-    "COLFUTURO offers each student a Scholarship-Loan of up to $50,000 USD."
+    "Imperial College London is offering Joint Graduate Loan-Scholarships, in partnership with COLFUTURO, to up to eight Colombian students admitted to a one-year full-time Master's course for the 2026-27 academic year."
    ],
    "source_urls": [
+    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/colfuturo--imperial-college-london-joint-graduate-loan-scholarship-20262027.php",
     "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/colfuturo-loan-scholarships/",
-    "https://www.imperial.ac.uk/grantham/education/masters-programmes/msc-in-sustainable-energy-futures/funding-and-scholarships/",
-    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/colfuturo--imperial-college-london-joint-graduate-loan-scholarship-20262027.php"
+    "https://www.imperial.ac.uk/grantham/education/masters-programmes/msc-in-sustainable-energy-futures/funding-and-scholarships/"
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "25b4704eebda",
    "university_slug": "imperial-ac-uk"
   },
@@ -1867,7 +1867,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ba098ab72e68",
    "university_slug": "imperial-ac-uk"
   },
@@ -1914,7 +1914,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e4f3cab6ffd9",
    "university_slug": "imperial-ac-uk"
   },
@@ -1964,7 +1964,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d4f53adcfa46",
    "university_slug": "imperial-ac-uk"
   },
@@ -2012,7 +2012,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "55bfe321a53c",
    "university_slug": "imperial-ac-uk"
   },
@@ -2064,7 +2064,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "cd820a761030",
    "university_slug": "imperial-ac-uk"
   },
@@ -2117,7 +2117,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c90cb3c7302e",
    "university_slug": "imperial-ac-uk"
   },
@@ -2168,7 +2168,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "af7e6a44b501",
    "university_slug": "imperial-ac-uk"
   },
@@ -2212,7 +2212,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "cb3d05e2089b",
    "university_slug": "imperial-ac-uk"
   },
@@ -2258,7 +2258,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ca3f75d11c18",
    "university_slug": "imperial-ac-uk"
   },
@@ -2302,7 +2302,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f727ce108a5b",
    "university_slug": "imperial-ac-uk"
   },
@@ -2351,7 +2351,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4b74c59fc7ae",
    "university_slug": "imperial-ac-uk"
   },
@@ -2400,7 +2400,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ea011e3469b9",
    "university_slug": "imperial-ac-uk"
   },
@@ -2453,7 +2453,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "90be2379d347",
    "university_slug": "imperial-ac-uk"
   },
@@ -2508,7 +2508,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ea2640280ce8",
    "university_slug": "imperial-ac-uk"
   },
@@ -2554,7 +2554,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c9a6eedf70c7",
    "university_slug": "imperial-ac-uk"
   },
@@ -2621,7 +2621,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ea1374f02487",
    "university_slug": "imperial-ac-uk"
   },
@@ -2669,7 +2669,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9fd03e4a876e",
    "university_slug": "imperial-ac-uk"
   },
@@ -2714,7 +2714,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2ffa80852c66",
    "university_slug": "imperial-ac-uk"
   },
@@ -2763,7 +2763,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1b14777a54b3",
    "university_slug": "imperial-ac-uk"
   },
@@ -2812,7 +2812,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "447b1c8c41b6",
    "university_slug": "imperial-ac-uk"
   },
@@ -2861,7 +2861,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e6669a5b2c38",
    "university_slug": "imperial-ac-uk"
   },
@@ -2910,7 +2910,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e147807fda18",
    "university_slug": "imperial-ac-uk"
   },
@@ -2954,7 +2954,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "badc6940cb8f",
    "university_slug": "imperial-ac-uk"
   },
@@ -3008,7 +3008,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3a2cbd4bcb66",
    "university_slug": "imperial-ac-uk"
   },
@@ -3064,7 +3064,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "68c123fd803c",
    "university_slug": "imperial-ac-uk"
   },
@@ -3119,7 +3119,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "34ff9c6622f9",
    "university_slug": "imperial-ac-uk"
   },
@@ -3163,7 +3163,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "144996b04a20",
    "university_slug": "imperial-ac-uk"
   },
@@ -3207,7 +3207,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3dcb8b6b410c",
    "university_slug": "imperial-ac-uk"
   },
@@ -3252,7 +3252,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f2d6371d0478",
    "university_slug": "imperial-ac-uk"
   },
@@ -3297,7 +3297,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7ac27c2c6c40",
    "university_slug": "imperial-ac-uk"
   },
@@ -3346,7 +3346,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a4f20f865435",
    "university_slug": "imperial-ac-uk"
   },
@@ -3394,7 +3394,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e48a13735a03",
    "university_slug": "imperial-ac-uk"
   },
@@ -3440,7 +3440,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1025dc21ac30",
    "university_slug": "imperial-ac-uk"
   },
@@ -3484,7 +3484,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8121978ce525",
    "university_slug": "imperial-ac-uk"
   },
@@ -3528,7 +3528,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e4872214c73a",
    "university_slug": "imperial-ac-uk"
   },
@@ -3572,7 +3572,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6608597e4ed2",
    "university_slug": "imperial-ac-uk"
   },
@@ -3623,7 +3623,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "785a1a5ee869",
    "university_slug": "imperial-ac-uk"
   },
@@ -3672,7 +3672,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "48605ba3e034",
    "university_slug": "imperial-ac-uk"
   },
@@ -3719,7 +3719,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "16d68e71e167",
    "university_slug": "imperial-ac-uk"
   },
@@ -3765,7 +3765,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "15c7cc919d6a",
    "university_slug": "imperial-ac-uk"
   },
@@ -3815,7 +3815,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "afd613fe2397",
    "university_slug": "imperial-ac-uk"
   },
@@ -3862,7 +3862,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "fc9d39d48085",
    "university_slug": "imperial-ac-uk"
   },
@@ -3915,7 +3915,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b162e912d40b",
    "university_slug": "imperial-ac-uk"
   },
@@ -3959,7 +3959,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b9b66bf0b354",
    "university_slug": "imperial-ac-uk"
   },
@@ -4011,7 +4011,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "dc3e577def3f",
    "university_slug": "imperial-ac-uk"
   },
@@ -4059,7 +4059,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "45a204391e6c",
    "university_slug": "imperial-ac-uk"
   },
@@ -4122,7 +4122,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5ab7c2b6a91f",
    "university_slug": "imperial-ac-uk"
   },
@@ -4171,7 +4171,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3c3f1279af5c",
    "university_slug": "imperial-ac-uk"
   },
@@ -4223,7 +4223,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9923db4d9d4d",
    "university_slug": "imperial-ac-uk"
   },
@@ -4274,7 +4274,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e6ea6f80b092",
    "university_slug": "imperial-ac-uk"
   },
@@ -4322,7 +4322,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b293654a4c9c",
    "university_slug": "imperial-ac-uk"
   },
@@ -4367,7 +4367,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4f58854001ac",
    "university_slug": "imperial-ac-uk"
   },
@@ -4413,7 +4413,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3b51a450532b",
    "university_slug": "imperial-ac-uk"
   },
@@ -4462,7 +4462,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "86e5de1143f1",
    "university_slug": "imperial-ac-uk"
   },
@@ -4508,7 +4508,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6041faed4228",
    "university_slug": "imperial-ac-uk"
   },
@@ -4555,7 +4555,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "07d2d1e2bef7",
    "university_slug": "imperial-ac-uk"
   },
@@ -4603,7 +4603,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "cad8adf5f94b",
    "university_slug": "imperial-ac-uk"
   },
@@ -4654,7 +4654,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c8c3d7435c9f",
    "university_slug": "imperial-ac-uk"
   },
@@ -4704,7 +4704,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "84a5dd93c3ce",
    "university_slug": "imperial-ac-uk"
   },
@@ -4752,7 +4752,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2c5dd319a49c",
    "university_slug": "imperial-ac-uk"
   },
@@ -4801,7 +4801,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4c6d9564e516",
    "university_slug": "imperial-ac-uk"
   },
@@ -4860,7 +4860,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "63896bd871f2",
    "university_slug": "imperial-ac-uk"
   },
@@ -4910,7 +4910,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "96394fddf19b",
    "university_slug": "imperial-ac-uk"
   },
@@ -4955,7 +4955,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1a84c1c72617",
    "university_slug": "imperial-ac-uk"
   },
@@ -5002,7 +5002,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e94b8d5427fb",
    "university_slug": "imperial-ac-uk"
   },
@@ -5050,7 +5050,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "971a1cbde570",
    "university_slug": "imperial-ac-uk"
   },
@@ -5099,7 +5099,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c83f35f75594",
    "university_slug": "imperial-ac-uk"
   },
@@ -5147,7 +5147,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a596b41e4ac2",
    "university_slug": "imperial-ac-uk"
   },
@@ -5197,7 +5197,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "bd40ed5f9993",
    "university_slug": "imperial-ac-uk"
   },
@@ -5247,7 +5247,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2a5ee78112f0",
    "university_slug": "imperial-ac-uk"
   },
@@ -5297,7 +5297,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "75c95f40187d",
    "university_slug": "imperial-ac-uk"
   },
@@ -5345,7 +5345,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "022e321a9e70",
    "university_slug": "imperial-ac-uk"
   },
@@ -5389,7 +5389,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "40d91da07e29",
    "university_slug": "imperial-ac-uk"
   },
@@ -5437,7 +5437,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "75741054fc83",
    "university_slug": "imperial-ac-uk"
   },
@@ -5487,7 +5487,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "efdaaa53c9c1",
    "university_slug": "imperial-ac-uk"
   },
@@ -5534,7 +5534,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "263e2ff77c71",
    "university_slug": "imperial-ac-uk"
   },
@@ -5579,7 +5579,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "371511018787",
    "university_slug": "imperial-ac-uk"
   },
@@ -5625,7 +5625,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3f485b1a6b39",
    "university_slug": "imperial-ac-uk"
   },
@@ -5677,7 +5677,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0f2ddc04aa41",
    "university_slug": "imperial-ac-uk"
   },
@@ -5730,7 +5730,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e614ef2dfb55",
    "university_slug": "imperial-ac-uk"
   },
@@ -5776,7 +5776,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ba4064777cc4",
    "university_slug": "imperial-ac-uk"
   },
@@ -5824,7 +5824,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e25139b16f92",
    "university_slug": "imperial-ac-uk"
   },
@@ -5869,7 +5869,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "619b3b43a017",
    "university_slug": "imperial-ac-uk"
   },
@@ -5914,7 +5914,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f6024ea24610",
    "university_slug": "imperial-ac-uk"
   },
@@ -5963,7 +5963,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d73dba5febd7",
    "university_slug": "imperial-ac-uk"
   },
@@ -6026,7 +6026,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d7d55ccb36bc",
    "university_slug": "imperial-ac-uk"
   },
@@ -6074,7 +6074,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "bfed5076e285",
    "university_slug": "imperial-ac-uk"
   },
@@ -6100,7 +6100,7 @@
    ],
    "number_of_awards": "",
    "duration": "",
-   "eligibility": "Fee status: Home, Overseas; Academic: Enrolled full-time undergraduate or postgraduate programme at Imperial College London; Subject: Sport; Experience: Competing at regional, national, or international levels in chosen sport; Demonstrate talent and commitment; expected to represent Imperial in BUCS events; continuing students",
+   "eligibility": "Fee status: Home, Overseas; Academic: Enrolled full-time undergraduate or postgraduate programme at Imperial College London; Experience: Competing at regional, national, or international levels in chosen sport; Demonstrate talent and commitment; expected to represent Imperial in BUCS events; continuing students",
    "programme_scope": "all_postgraduate",
    "programmes_text": "Open to applicants in listed departments including Business School, Medicine, Computing, Engineering departments and others",
    "courses": [],
@@ -6128,7 +6128,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "06c9e440a9a6",
    "university_slug": "imperial-ac-uk"
   },
@@ -6166,18 +6166,18 @@
    "restrictions": "Students on year abroad receive 15% of eligible amount",
    "evidence": [
     "To be eligible to receive an Imperial Bursary you must have been assessed for means tested funding from Student Finance England",
-    "The Imperial Bursary is assessed based on Household Income information, that we collect from the Student Loan Company system.",
-    "Find out more about the Imperial Bursary, including your eligibility, which offers up to £5,000 per year on top of any government funding."
+    "Find out more about the Imperial Bursary, including your eligibility, which offers up to £5,000 per year on top of any government funding.",
+    "The Imperial Bursary is assessed based on Household Income information, that we collect from the Student Loan Company system."
    ],
    "source_urls": [
     "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/student-finance/public/2024-Scholarships-Ts-and-Cs.pdf",
-    "https://www.imperial.ac.uk/students/fees-and-funding/undergraduate-funding/loans-and-grants/student-funding-sharia-law/",
     "https://www.imperial.ac.uk/students/fees-and-funding/",
-    "https://www.imperial.ac.uk/students/fees-and-funding/contact/"
+    "https://www.imperial.ac.uk/students/fees-and-funding/contact/",
+    "https://www.imperial.ac.uk/students/fees-and-funding/undergraduate-funding/loans-and-grants/student-funding-sharia-law/"
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "dac408168f82",
    "university_slug": "imperial-ac-uk"
   },
@@ -6198,7 +6198,7 @@
    ],
    "number_of_awards": "",
    "duration": "",
-   "eligibility": "Academic: Undergraduate degree from Imperial awarded at minimum upper second class, or Master's degree awarded at minimum Merit; Applied automatically to applicants who receive an offer of admission to an MSc programme",
+   "eligibility": "Academic: Undergraduate degree from Imperial awarded at minimum upper second class, or Master's degree awarded at minimum Merit",
    "programme_scope": "all_masters",
    "programmes_text": "MSc programmes",
    "courses": [],
@@ -6224,7 +6224,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "798ec8ee6bc7",
    "university_slug": "imperial-ac-uk"
   },
@@ -6268,7 +6268,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5c7909040c64",
    "university_slug": "imperial-ac-uk"
   },
@@ -6312,7 +6312,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9960f0c75601",
    "university_slug": "imperial-ac-uk"
   },
@@ -6358,7 +6358,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8e15470870c1",
    "university_slug": "imperial-ac-uk"
   },
@@ -6407,7 +6407,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "64e17cd120cf",
    "university_slug": "imperial-ac-uk"
   },
@@ -6451,7 +6451,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a5f7da5621d6",
    "university_slug": "imperial-ac-uk"
   },
@@ -6473,7 +6473,7 @@
    ],
    "number_of_awards": "",
    "duration": "",
-   "eligibility": "Fee status: Home, Overseas; Academic: Excellent academic background; Subject: Eligible Business School MSc programmes; Experience: Clear career potential and compelling personal statement; Financial need: Demonstrates financial need showing inability to otherwise enrol on an MSc programme; New entrants only; strong all-round application and interview performance",
+   "eligibility": "Fee status: Home, Overseas; Academic: Excellent academic background; Subject: Eligible Business School MSc programmes; Experience: Clear career potential and compelling personal statement; New entrants only; strong all-round application and interview performance",
    "programme_scope": "specific_courses",
    "programmes_text": "Eligible MSc programmes in the Business School, including MSc Finance, MSc in Management (MiM), MSc Business Analytics and others listed",
    "courses": [
@@ -6514,7 +6514,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5db4f71eb998",
    "university_slug": "imperial-ac-uk"
   },
@@ -6577,7 +6577,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d822874ee3d0",
    "university_slug": "imperial-ac-uk"
   },
@@ -6624,7 +6624,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "311e4297425d",
    "university_slug": "imperial-ac-uk"
   },
@@ -6673,7 +6673,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "06d1e8712c27",
    "university_slug": "imperial-ac-uk"
   },
@@ -6714,12 +6714,12 @@
    "evidence": [
     "Eligible courses: All full-time, on-campus MSc courses in the Faculty of Engineering.",
     "Each Scholarship will be at least £15,000 per annum for the full duration of your course",
+    "Scholarships are available to outstanding international applicants for postgraduate taught courses.",
+    "Value £15,000",
     "Eligible courses : Selected full-time, on-campus Master's courses offered by Faculty of Medicine.",
     "Eligible courses : Selected full-time, on-campus Master's courses offered by Faculty of Natural Sciences.",
     "Note : The £15,000 scholarship award will be applied directly to the recipient's tuition fees.",
-    "Eligible courses : All full-time, on-campus MSc courses offered by Imperial Business School.",
-    "Scholarships are available to outstanding international applicants for postgraduate taught courses.",
-    "Value £15,000"
+    "Eligible courses : All full-time, on-campus MSc courses offered by Imperial Business School."
    ],
    "source_urls": [
     "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/apply/",
@@ -6729,7 +6729,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0e6a9cf604c4",
    "university_slug": "imperial-ac-uk"
   },
@@ -6779,7 +6779,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a360e9caeb6a",
    "university_slug": "imperial-ac-uk"
   },
@@ -6802,7 +6802,7 @@
    ],
    "number_of_awards": "at least 300",
    "duration": "for each year of course",
-   "eligibility": "Fee status: International student paying the Overseas rate of tuition; Nationality: Outstanding international applicants; Academic: Minimum entry and eligibility requirements for the course; Subject: Full-time undergraduate course, or selected full-time postgraduate taught course offering an Imperial Inspires scholarship in Faculty of Engineering, Faculty of Natural Sciences, Faculty of Medicine or Imperial Business School; Starting undergraduate or selected full-time postgraduate taught courses in 2027",
+   "eligibility": "Fee status: International student paying the Overseas rate of tuition; Academic: Minimum entry and eligibility requirements for the course; Subject: Full-time undergraduate course, or selected full-time postgraduate taught course offering an Imperial Inspires scholarship in Faculty of Engineering, Faculty of Natural Sciences, Faculty of Medicine or Imperial Business School",
    "programme_scope": "specific_courses",
    "programmes_text": "Selected full-time postgraduate taught courses in Engineering, Natural Sciences, Medicine and Imperial Business School, plus full-time undergraduate courses.",
    "courses": [],
@@ -6820,20 +6820,20 @@
    "evidence": [
     "we are offering at least 300 scholarships worth £15,000 per year for eligible international students",
     "Successful applicants will be awarded £15,000 per year for each year of course",
+    "Our new scholarship programme will support at least 300 outstanding international students starting undergraduate or selected full-time postgraduate taught courses in 2027.",
     "For 2027 entry, we're offering at least 300 scholarships worth £15,000 per year for international students eligible to pay our Overseas rate of tuition.",
-    "Value: £15,000 per year for each year of your course. For students who apply for autumn 2027 entry, we are offering at least 300 Imperial Inspires scholarships.",
-    "Our new scholarship programme will support at least 300 outstanding international students starting undergraduate or selected full-time postgraduate taught courses in 2027."
+    "Value: £15,000 per year for each year of your course. For students who apply for autumn 2027 entry, we are offering at least 300 Imperial Inspires scholarships."
    ],
    "source_urls": [
     "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/",
     "https://www.imperial.ac.uk/study/apply/postgraduate-taught/offer-holders/fees-and-funding/",
+    "https://www.imperial.ac.uk/",
     "https://www.imperial.ac.uk/study/help-centre/funding-and-scholarships/imperial-inspires-scholarships.php",
-    "https://www.imperial.ac.uk/aeronautics/study/pg/scholarships/",
-    "https://www.imperial.ac.uk/"
+    "https://www.imperial.ac.uk/aeronautics/study/pg/scholarships/"
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f6aac4809369",
    "university_slug": "imperial-ac-uk"
   },
@@ -6897,7 +6897,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e5b7c95cb242",
    "university_slug": "imperial-ac-uk"
   },
@@ -6945,7 +6945,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0f8b8f4df45a",
    "university_slug": "imperial-ac-uk"
   },
@@ -6993,7 +6993,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "890a34b9888b",
    "university_slug": "imperial-ac-uk"
   },
@@ -7040,7 +7040,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "04ef5932f813",
    "university_slug": "imperial-ac-uk"
   },
@@ -7100,7 +7100,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d71ee3a87f0c",
    "university_slug": "imperial-ac-uk"
   },
@@ -7149,7 +7149,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "195eed4184ec",
    "university_slug": "imperial-ac-uk"
   },
@@ -7194,7 +7194,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ff40ffa6e8eb",
    "university_slug": "imperial-ac-uk"
   },
@@ -7240,7 +7240,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1d1cd7832cbc",
    "university_slug": "imperial-ac-uk"
   },
@@ -7267,7 +7267,7 @@
    "programme_scope": "subject_area",
    "programmes_text": "One-year full-time MSc or MRes courses in Faculty of Engineering, Faculty of Natural Sciences, Faculty of Medicine or Imperial Business School",
    "courses": [],
-   "department": "Chemistry",
+   "department": "Aeronautics; Bioengineering; Brain Sciences; Business School; Centre for Environmental Policy; Chemical Engineering; Chemistry; Civil and Environmental Engineering; Computing; Design Engineering; Earth Science and Engineering; Electrical and Electronic Engineering; Immunology and Inflammation; Infectious Disease; Institute of Clinical Sciences; Life Sciences; Materials; Mathematics; Mechanical Engineering; Metabolism, Digestion and Reproduction; National Heart and Lung Institute; Physics; School of Public Health; Surgery and Cancer",
    "application_type": "separate_application",
    "application_process": "Apply for a Master's course; receive invitation week beginning 10 May 2027; complete online application via Qualtrics; submit by deadline.",
    "documents": [],
@@ -7281,19 +7281,19 @@
    "evidence": [
     "There are 10 scholarships available, each worth £10,000 towards tuition fees for an eligible one-year, full-time Master's course",
     "The scholarship is a contribution towards tuition fees and does not cover the full cost of studying or living in the UK.",
-    "be a domicile of India",
-    "The application deadline is 6 May 2027.",
     "Value £10,000 towards tuition fees; Number of awards 10",
-    "The deadline for submitting the scholarship application is 23 May 2027."
+    "The deadline for submitting the scholarship application is 23 May 2027.",
+    "be a domicile of India",
+    "The application deadline is 6 May 2027."
    ],
    "source_urls": [
     "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/india-future-leaders-scholarships/",
-    "https://www.imperial.ac.uk/chemistry/postgraduate/mres/scholarships-/",
-    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/india-future-leaders-scholarship-20272028.php"
+    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/india-future-leaders-scholarship-20272028.php",
+    "https://www.imperial.ac.uk/chemistry/postgraduate/mres/scholarships-/"
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "efe2707781e6",
    "university_slug": "imperial-ac-uk"
   },
@@ -7341,7 +7341,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b3a509eb786c",
    "university_slug": "imperial-ac-uk"
   },
@@ -7392,7 +7392,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "78fc7e1a7027",
    "university_slug": "imperial-ac-uk"
   },
@@ -7442,7 +7442,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "045330b9a9fd",
    "university_slug": "imperial-ac-uk"
   },
@@ -7490,7 +7490,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0c42470ae1ac",
    "university_slug": "imperial-ac-uk"
   },
@@ -7538,7 +7538,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4aea4e09ff0c",
    "university_slug": "imperial-ac-uk"
   },
@@ -7582,7 +7582,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f854ec35e3af",
    "university_slug": "imperial-ac-uk"
   },
@@ -7644,7 +7644,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8640861c8bd2",
    "university_slug": "imperial-ac-uk"
   },
@@ -7695,7 +7695,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b9ff01a2e712",
    "university_slug": "imperial-ac-uk"
   },
@@ -7739,7 +7739,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "99da60dd6d03",
    "university_slug": "imperial-ac-uk"
   },
@@ -7787,7 +7787,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e68243e96e8d",
    "university_slug": "imperial-ac-uk"
   },
@@ -7831,7 +7831,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "18365ceeeda1",
    "university_slug": "imperial-ac-uk"
   },
@@ -7878,7 +7878,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a59aab9f7b9a",
    "university_slug": "imperial-ac-uk"
   },
@@ -7933,7 +7933,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "09244d25cd50",
    "university_slug": "imperial-ac-uk"
   },
@@ -7984,7 +7984,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "de2a1f986e06",
    "university_slug": "imperial-ac-uk"
   },
@@ -8039,7 +8039,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "386c102054e6",
    "university_slug": "imperial-ac-uk"
   },
@@ -8089,7 +8089,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "53b5a97d7dcd",
    "university_slug": "imperial-ac-uk"
   },
@@ -8138,7 +8138,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0f72a6bec4a1",
    "university_slug": "imperial-ac-uk"
   },
@@ -8182,7 +8182,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1418f80f2ae9",
    "university_slug": "imperial-ac-uk"
   },
@@ -8229,7 +8229,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6c089494dec5",
    "university_slug": "imperial-ac-uk"
   },
@@ -8276,7 +8276,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f5246acf2040",
    "university_slug": "imperial-ac-uk"
   },
@@ -8328,7 +8328,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "db17c3260cb6",
    "university_slug": "imperial-ac-uk"
   },
@@ -8381,7 +8381,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c25e152de9e6",
    "university_slug": "imperial-ac-uk"
   },
@@ -8433,7 +8433,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "77e0e9738626",
    "university_slug": "imperial-ac-uk"
   },
@@ -8455,7 +8455,7 @@
    ],
    "number_of_awards": "1",
    "duration": "",
-   "eligibility": "Fee status: Home, Overseas; Academic: Must have received and accepted an offer and fulfilled all offer conditions; Subject: MSc in Applied Multiomics in Biomedicine; Commencing the MSc Applied Multiomics in Biomedicine in October 2027; available to new entrants only.",
+   "eligibility": "Fee status: Home, Overseas; Academic: Must have received and accepted an offer and fulfilled all offer conditions; Commencing the MSc Applied Multiomics in Biomedicine in October 2027; available to new entrants only.",
    "programme_scope": "specific_courses",
    "programmes_text": "MSc Applied Multiomics in Biomedicine",
    "courses": [
@@ -8489,7 +8489,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9918fde064a0",
    "university_slug": "imperial-ac-uk"
   },
@@ -8536,7 +8536,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "fc1da58bf2d3",
    "university_slug": "imperial-ac-uk"
   },
@@ -8587,7 +8587,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "58046ee53b1a",
    "university_slug": "imperial-ac-uk"
   },
@@ -8608,7 +8608,7 @@
    ],
    "number_of_awards": "1",
    "duration": "",
-   "eligibility": "Fee status: Home, Overseas; Academic: Must have received and accepted an offer and fulfilled all offer criteria; Subject: MSc in Computational Biomedicine (online); Commencing course of study in 2027/28 (October 2027); new entrants only.",
+   "eligibility": "Fee status: Home, Overseas; Academic: Must have received and accepted an offer and fulfilled all offer criteria; Commencing course of study in 2027/28 (October 2027); new entrants only.",
    "programme_scope": "specific_courses",
    "programmes_text": "MSc Computational Biomedicine (Online), streams: Computational Genomics and Computational Brain Sciences",
    "courses": [
@@ -8643,7 +8643,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a361c12e31dc",
    "university_slug": "imperial-ac-uk"
   },
@@ -8693,7 +8693,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3001918325b2",
    "university_slug": "imperial-ac-uk"
   },
@@ -8744,7 +8744,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6e56e7c7d3ad",
    "university_slug": "imperial-ac-uk"
   },
@@ -8799,7 +8799,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2c5292dc7b4d",
    "university_slug": "imperial-ac-uk"
   },
@@ -8853,7 +8853,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b7e4dd4646fb",
    "university_slug": "imperial-ac-uk"
   },
@@ -8904,7 +8904,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a9117b03cf7f",
    "university_slug": "imperial-ac-uk"
   },
@@ -8955,7 +8955,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2428448744a1",
    "university_slug": "imperial-ac-uk"
   },
@@ -9010,7 +9010,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1bb109c2133e",
    "university_slug": "imperial-ac-uk"
   },
@@ -9064,7 +9064,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "074698ed38b5",
    "university_slug": "imperial-ac-uk"
   },
@@ -9109,7 +9109,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b7d2123246f8",
    "university_slug": "imperial-ac-uk"
   },
@@ -9160,7 +9160,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7f61c5f0d930",
    "university_slug": "imperial-ac-uk"
   },
@@ -9219,7 +9219,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b7f1854b9a16",
    "university_slug": "imperial-ac-uk"
   },
@@ -9263,7 +9263,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9f02d36e5505",
    "university_slug": "imperial-ac-uk"
   },
@@ -9316,7 +9316,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "820deeab303e",
    "university_slug": "imperial-ac-uk"
   },
@@ -9360,7 +9360,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6b03cfc8ad20",
    "university_slug": "imperial-ac-uk"
   },
@@ -9411,7 +9411,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b62a2ff8cbff",
    "university_slug": "imperial-ac-uk"
   },
@@ -9455,7 +9455,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5e2962870c57",
    "university_slug": "imperial-ac-uk"
   },
@@ -9501,7 +9501,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c1b455980dd1",
    "university_slug": "imperial-ac-uk"
   },
@@ -9549,7 +9549,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8f80048fa2c6",
    "university_slug": "imperial-ac-uk"
   },
@@ -9593,7 +9593,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "143d8df95957",
    "university_slug": "imperial-ac-uk"
   },
@@ -9638,7 +9638,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "281634ce630e",
    "university_slug": "imperial-ac-uk"
   },
@@ -9686,7 +9686,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "48bc84c71aeb",
    "university_slug": "imperial-ac-uk"
   },
@@ -9734,7 +9734,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9df64114cda0",
    "university_slug": "imperial-ac-uk"
   },
@@ -9782,7 +9782,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7c6f21471bbb",
    "university_slug": "imperial-ac-uk"
   },
@@ -9828,7 +9828,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1bd34142c1d9",
    "university_slug": "imperial-ac-uk"
   },
@@ -9872,7 +9872,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b76068571d85",
    "university_slug": "imperial-ac-uk"
   },
@@ -9923,7 +9923,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6da7c6918e88",
    "university_slug": "imperial-ac-uk"
   },
@@ -9974,7 +9974,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "eb203fc9753d",
    "university_slug": "imperial-ac-uk"
   },
@@ -10018,7 +10018,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "da9cc73f5208",
    "university_slug": "imperial-ac-uk"
   },
@@ -10062,7 +10062,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7a243b935ae6",
    "university_slug": "imperial-ac-uk"
   },
@@ -10108,7 +10108,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4895b1185f94",
    "university_slug": "imperial-ac-uk"
   },
@@ -10155,7 +10155,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "243877547bc9",
    "university_slug": "imperial-ac-uk"
   },
@@ -10206,7 +10206,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "7ade2bd32f5e",
    "university_slug": "imperial-ac-uk"
   },
@@ -10252,7 +10252,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "864acb0a5231",
    "university_slug": "imperial-ac-uk"
   },
@@ -10302,7 +10302,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "51dc7affe624",
    "university_slug": "imperial-ac-uk"
   },
@@ -10351,7 +10351,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "36f3faad692a",
    "university_slug": "imperial-ac-uk"
   },
@@ -10397,7 +10397,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d21f9d2802ec",
    "university_slug": "imperial-ac-uk"
   },
@@ -10453,7 +10453,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "6191e093f797",
    "university_slug": "imperial-ac-uk"
   },
@@ -10502,7 +10502,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "fe24ef92b38f",
    "university_slug": "imperial-ac-uk"
   },
@@ -10552,7 +10552,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "aed22020cc42",
    "university_slug": "imperial-ac-uk"
   },
@@ -10601,7 +10601,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d85cb82f2e23",
    "university_slug": "imperial-ac-uk"
   },
@@ -10648,7 +10648,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "fca4bb97f141",
    "university_slug": "imperial-ac-uk"
   },
@@ -10692,7 +10692,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f68a87288340",
    "university_slug": "imperial-ac-uk"
   },
@@ -10737,7 +10737,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "54dfbbd17e3e",
    "university_slug": "imperial-ac-uk"
   },
@@ -10787,7 +10787,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c70ab6d7c4fb",
    "university_slug": "imperial-ac-uk"
   },
@@ -10836,7 +10836,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "3c80a1e7f295",
    "university_slug": "imperial-ac-uk"
   },
@@ -10886,7 +10886,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2785d1b33ffd",
    "university_slug": "imperial-ac-uk"
   },
@@ -10930,7 +10930,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a0ebb20ee42a",
    "university_slug": "imperial-ac-uk"
   },
@@ -10974,7 +10974,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "223c573c263e",
    "university_slug": "imperial-ac-uk"
   },
@@ -11028,7 +11028,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2092c8457df4",
    "university_slug": "imperial-ac-uk"
   },
@@ -11076,7 +11076,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c496555ab6ef",
    "university_slug": "imperial-ac-uk"
   },
@@ -11141,7 +11141,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "a27093976838",
    "university_slug": "imperial-ac-uk"
   },
@@ -11185,7 +11185,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "9c967bf5523b",
    "university_slug": "imperial-ac-uk"
   },
@@ -11245,7 +11245,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2d7a377b26c3",
    "university_slug": "imperial-ac-uk"
   },
@@ -11304,7 +11304,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5e3946b40cda",
    "university_slug": "imperial-ac-uk"
   },
@@ -11348,7 +11348,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "27afcd090916",
    "university_slug": "imperial-ac-uk"
   },
@@ -11393,7 +11393,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5843fcd82a49",
    "university_slug": "imperial-ac-uk"
   },
@@ -11441,7 +11441,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "24ef6d9726d1",
    "university_slug": "imperial-ac-uk"
   },
@@ -11488,7 +11488,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "8300272dc3ba",
    "university_slug": "imperial-ac-uk"
   },
@@ -11537,7 +11537,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "72d5a3f403a1",
    "university_slug": "imperial-ac-uk"
   },
@@ -11587,7 +11587,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "121412ffedec",
    "university_slug": "imperial-ac-uk"
   },
@@ -11631,7 +11631,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "cced13db0d2d",
    "university_slug": "imperial-ac-uk"
   },
@@ -11679,7 +11679,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "658918413ea5",
    "university_slug": "imperial-ac-uk"
   },
@@ -11725,7 +11725,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1550428fb259",
    "university_slug": "imperial-ac-uk"
   },
@@ -11770,7 +11770,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "abc1b8b5fc16",
    "university_slug": "imperial-ac-uk"
   },
@@ -11817,7 +11817,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "25e0b2130f09",
    "university_slug": "imperial-ac-uk"
   },
@@ -11868,7 +11868,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "98090c380f15",
    "university_slug": "imperial-ac-uk"
   },
@@ -11919,7 +11919,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2afda25b22bd",
    "university_slug": "imperial-ac-uk"
   },
@@ -11964,7 +11964,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "e694d7d1cb4c",
    "university_slug": "imperial-ac-uk"
   },
@@ -12013,7 +12013,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "ab36ddd5b90f",
    "university_slug": "imperial-ac-uk"
   },
@@ -12057,7 +12057,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "83be5f9c976b",
    "university_slug": "imperial-ac-uk"
   },
@@ -12101,7 +12101,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d22b719631dd",
    "university_slug": "imperial-ac-uk"
   },
@@ -12147,7 +12147,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "4608f690f925",
    "university_slug": "imperial-ac-uk"
   },
@@ -12191,7 +12191,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "c5bb69bfbdbe",
    "university_slug": "imperial-ac-uk"
   },
@@ -12239,7 +12239,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "5dc8d1e4988b",
    "university_slug": "imperial-ac-uk"
   },
@@ -12285,7 +12285,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "15e98f38e105",
    "university_slug": "imperial-ac-uk"
   },
@@ -12333,7 +12333,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b000a7d3afff",
    "university_slug": "imperial-ac-uk"
   },
@@ -12378,7 +12378,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "da10b5ee4e11",
    "university_slug": "imperial-ac-uk"
   },
@@ -12442,7 +12442,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "d8a32539d0c4",
    "university_slug": "imperial-ac-uk"
   },
@@ -12491,7 +12491,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b4ccaf3086f8",
    "university_slug": "imperial-ac-uk"
   },
@@ -12537,7 +12537,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "927cd54b2fe0",
    "university_slug": "imperial-ac-uk"
   },
@@ -12584,7 +12584,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "0d4a09df3935",
    "university_slug": "imperial-ac-uk"
   },
@@ -12631,7 +12631,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "2b67565b3e12",
    "university_slug": "imperial-ac-uk"
   },
@@ -12680,7 +12680,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "20cd4a2312bb",
    "university_slug": "imperial-ac-uk"
   },
@@ -12736,7 +12736,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "1808135903f0",
    "university_slug": "imperial-ac-uk"
   },
@@ -12780,7 +12780,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "f054827e1b32",
    "university_slug": "imperial-ac-uk"
   },
@@ -12854,7 +12854,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "b2ce4511f7bc",
    "university_slug": "imperial-ac-uk"
   },
@@ -12879,7 +12879,7 @@
    ],
    "number_of_awards": "5",
    "duration": "One year",
-   "eligibility": "Fee status: Overseas; Nationality: Permanent resident of and passport holder of Brazil; not a dual British citizen; Academic: Hold an offer of admission to an eligible course by 3 March 2027; have completed degree or required components for entry; Subject: Eligible courses in listed departments in Business School, Faculty of Engineering, Faculty of Natural Sciences and Faculty of Medicine; Experience: Preference for candidates with no significant international exposure or previous UK study; active in STEM field with work experience or proven interest; English: Meet Imperial English language requirement by 30 June 2027; Financial need: Must not be able to privately fund UK studies and not receive duplicating support from other sources; Woman as defined under UK legislation; must return to home country for at least two years after scholarship; new entrants only; not employee or relative of His Majesty's Government or British Council staff in eligible countries",
+   "eligibility": "Nationality: Permanent resident of and passport holder of Brazil; not a dual British citizen; Academic: Hold an offer of admission to an eligible course by 3 March 2027; have completed degree or required components for entry; Subject: Eligible courses in listed departments in Business School, Faculty of Engineering, Faculty of Natural Sciences and Faculty of Medicine; Experience: Preference for candidates with no significant international exposure or previous UK study; active in STEM field with work experience or proven interest; English: Meet Imperial English language requirement by 30 June 2027; Financial need: Must not be able to privately fund UK studies and not receive duplicating support from other sources; Woman as defined under UK legislation; must return to home country for at least two years after scholarship; new entrants only; not employee or relative of His Majesty's Government or British Council staff in eligible countries",
    "programme_scope": "specific_courses",
    "programmes_text": "Only the listed courses are eligible, across Imperial Business School, Faculty of Engineering, Faculty of Natural Sciences and Faculty of Medicine.",
    "courses": [
@@ -12930,7 +12930,7 @@
    ],
    "university": "Imperial College London",
    "university_url": "https://www.imperial.ac.uk/",
-   "last_seen": "2026-12-20T17:56:18+00:00",
+   "last_seen": "2026-12-21T08:51:18+00:00",
    "id": "61bfd473b401",
    "university_slug": "imperial-ac-uk"
   }
