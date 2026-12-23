@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:05:06+00:00",
+ "generated_at": "2026-12-23T20:33:07+00:00",
  "universities": [
   {
    "name": "Imperial College London",
@@ -13,6 +13,20 @@
    "llm_calls": 1,
    "cost_usd": 0.0003,
    "seconds": 828,
+   "llm_failures": 0
+  },
+  {
+   "name": "ox.ac.uk",
+   "url": "https://www.ox.ac.uk/",
+   "slug": "ox-ac-uk",
+   "scraped_at": "2026-12-23T20:31:45+00:00",
+   "count": 0,
+   "pages_fetched": 15,
+   "pages_relevant": 0,
+   "pdfs": 0,
+   "llm_calls": 0,
+   "cost_usd": 0.0,
+   "seconds": 81,
    "llm_failures": 0
   }
  ],
