@@ -34,7 +34,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
+      # latest main, not the commit the run was triggered on (an earlier queued run may have saved results since)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -73,18 +76,29 @@ jobs:
           path: data/reports/
           if-no-files-found: ignore
 
+      # Save only the files this run produced, on top of the newest main, then regenerate the
+      # combined files. Runs never edit the same file, so they can't conflict.
       - name: Commit results
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        env:
+          INPUT_URL: ${{ inputs.url }}
         run: |
           git config user.name "scholarship-atlas-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data site/data
-          if git diff --cached --quiet; then
-            echo "No changes."
-            exit 0
-          fi
-          git commit -m "Update scholarships: ${INPUT_URL:-all universities}"
-          git pull --rebase
-          git push
-        env:
-          INPUT_URL: ${{ inputs.url }}
+          git add -A data/universities data/cache data/reports
+          git diff --cached --name-only > /tmp/changed.txt
+          if [ ! -s /tmp/changed.txt ]; then echo "No new results."; exit 0; fi
+          echo "Results from this run:"; cat /tmp/changed.txt
+          tar -cf /tmp/results.tar -T /tmp/changed.txt
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            tar -xf /tmp/results.tar
+            python -m scraper.run --rebuild
+            git add -A data site/data
+            if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+            git commit -q -m "Update scholarships: ${INPUT_URL:-all universities}"
+            if git push -q origin HEAD:main; then echo "Saved."; exit 0; fi
+            echo "main moved while saving; retrying ($attempt)"; sleep $((attempt * 5))
+          done
+          echo "Could not save results after 5 attempts"; exit 1

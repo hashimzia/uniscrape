@@ -49,7 +49,16 @@ def register(url: str, name: str, slug: str, scraped_at: str, count: int):
 
 
 def rebuild_site():
-    reg = load_json(REGISTRY, [])
+    """Regenerate the registry and the dashboard data from the per-university files, which are the
+    source of truth. Safe to run after merging results from different runs."""
+    reg = []
+    for f in sorted((DATA_DIR / "universities").glob("*.json")):
+        d = load_json(f, None)
+        if d and d.get("slug"):
+            reg.append({"slug": d["slug"], "url": d["url"], "name": d["name"],
+                        "last_scraped": d["scraped_at"], "scholarships": len(d["scholarships"])})
+    reg.sort(key=lambda u: u["name"].lower())
+    write_json(REGISTRY, reg)
     unis, all_recs = [], []
     for u in reg:
         d = load_json(DATA_DIR / "universities" / f"{u['slug']}.json", None)
@@ -90,7 +99,8 @@ def log_summary(r: dict):
         log.info("SUMMARY relevant %4d  %s", v, k)
 
 
-async def scrape_one(url: str, s: Settings, name: str | None = None) -> None:
+async def scrape_one(url: str, s: Settings, name: str | None = None) -> bool:
+    """Returns False if the site could not be scraped (nothing is saved in that case)."""
     url = normalize_url(url if "://" in url else "https://" + url)
     slug = slug_of(url)
     t0 = time.time()
@@ -120,9 +130,18 @@ async def scrape_one(url: str, s: Settings, name: str | None = None) -> None:
                               sorted(res.sections, key=lambda x: -x.score)]
         write_json(DATA_DIR / "reports" / f"{slug}.dryrun.json", report)
         est = report["est_tokens_in"] / 1e6 * s.price_in + report["est_tokens_in"] * 0.35 / 1e6 * s.price_out
+        if not any(str(k).startswith("2") for k in res.status_counts):
+            log.error("%s refused every request (%s); nothing to extract", url, res.status_counts)
+            return False
         log.info("dry run: %d candidate sections from %d pages; est. LLM cost ~$%.2f. Report: %s",
                  len(res.sections), res.pages_fetched, est, f"data/reports/{slug}.dryrun.json")
-        return
+        return True
+
+    if not any(str(k).startswith("2") for k in res.status_counts):
+        log.error("%s refused every request (HTTP %s). The site is blocking this crawler, "
+                  "so nothing was saved.", url, res.status_counts)
+        write_json(DATA_DIR / "reports" / f"{slug}.failed.json", report)
+        return False
 
     cache = Cache(DATA_DIR / "cache" / f"{slug}.json", s.model)
     ex = Extractor(s)
@@ -133,9 +152,10 @@ async def scrape_one(url: str, s: Settings, name: str | None = None) -> None:
 
     out_path = DATA_DIR / "universities" / f"{slug}.json"
     prev = load_json(out_path, None)
-    if prev and not scholarships and res.pages_fetched < 10:
-        log.error("crawl looks broken (%d pages, 0 records); keeping previous data", res.pages_fetched)
-        return
+    if prev and prev.get("scholarships") and not scholarships:
+        log.error("found 0 scholarships but %d were saved before; keeping previous data",
+                  len(prev["scholarships"]))
+        return False
 
     report |= {"llm_calls": ex.stats.calls, "llm_failures": ex.stats.failures,
                "llm_errors": ex.stats.errors[:20], "cached_sections": ex.stats.cached_sections,
@@ -148,6 +168,7 @@ async def scrape_one(url: str, s: Settings, name: str | None = None) -> None:
     register(url, res.university, slug, scraped_at, len(scholarships))
     log.info("%s: %d scholarships, %d LLM calls, $%.3f, %ds", res.university, len(scholarships),
              ex.stats.calls, ex.stats.cost(s), report["seconds"])
+    return True
 
 
 def main(argv=None):
@@ -184,10 +205,12 @@ def main(argv=None):
         urls += [u["url"] for u in load_json(REGISTRY, [])]
     if not urls:
         ap.error("give a URL, --all or --rebuild")
-    for u in dict.fromkeys(urls):
-        asyncio.run(scrape_one(u, s, a.name if len(urls) == 1 else None))
+    results = [asyncio.run(scrape_one(u, s, a.name if len(urls) == 1 else None))
+               for u in dict.fromkeys(urls)]
     if not s.dry_run:
         rebuild_site()
+    if not any(results):
+        return 1          # every requested university failed -> mark the run as failed
 
 
 if __name__ == "__main__":
